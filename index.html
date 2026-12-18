@@ -1,0 +1,2299 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta id="themeColorMeta" name="theme-color" content="#FFF5F8">
+    <title>تولدت مبارک نرگس من 🌸</title>
+    <!-- پیش‌نمایش شیک لینک هنگام ارسال در تلگرام (بدون لو رفتن عکس سورپرایز) -->
+    <meta property="og:title" content="تولدت مبارک نرگس من 🌸">
+    <meta property="og:description" content="یه دنیای کوچیک و پرستاره که فقط برای ۱۹ سالگیت ساخته شده... ✨">
+    <meta property="og:type" content="website">
+    <!-- بارگذاری فونت زیبای فارسی وزیرمتن -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- بارگذاری Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                    },
+                    colors: {
+                        roseSoft: '#FFF0F5',
+                        pinkBlush: '#FFD6E7',
+                        pinkVibrant: '#FF75A0',
+                        roseGold: '#E09F9D',
+                        berryDeep: '#882D4F',
+                        creamWhite: '#FFFDFD'
+                    },
+                    animation: {
+                        'float': 'float 4s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'spin-slow': 'spin 12s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* استایل‌های سفارشی برای حس لوکس، صورتی پاستلی و انیمیشن‌های نرم */
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background: linear-gradient(135deg, #FFF5F8 0%, #FFE4EE 45%, #FDE2E9 100%);
+            color: #5C2238;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* قفل و تغییر رنگ پس‌زمینه کل صفحه در حالت شب برای جلوگیری از دیده شدن لبه‌های صورتی در موبایل */
+        html.night-mode-active,
+        body.night-mode-active {
+            background: #060918 !important;
+            background-color: #060918 !important;
+            overflow: hidden !important;
+            overscroll-behavior: none;
+        }
+
+        /* افکت شیشه‌ای صورتی و رزگلد */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.72);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1.5px solid rgba(255, 182, 206, 0.55);
+            box-shadow: 0 15px 35px -5px rgba(235, 118, 158, 0.16), 0 4px 12px rgba(224, 159, 157, 0.1);
+        }
+
+        .rose-gold-gradient {
+            background: linear-gradient(135deg, #FF75A0 0%, #E88D9C 50%, #D9829B 100%);
+        }
+
+        .rose-gold-text {
+            background: linear-gradient(135deg, #D84374 0%, #B85B78 50%, #E6648C 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* انیمیشن ظاهر شدن نرم بخش‌ها حین اسکرول */
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* انیمیشن شعله شمع تولد */
+        @keyframes flicker {
+            0%, 100% { transform: scale(1) rotate(-2deg); opacity: 1; }
+            25% { transform: scale(1.08) rotate(2deg); opacity: 0.92; }
+            50% { transform: scale(0.95) rotate(-1deg); opacity: 1; }
+            75% { transform: scale(1.05) rotate(1deg); opacity: 0.95; }
+        }
+
+        .candle-flame {
+            transform-origin: bottom center;
+            animation: flicker 1.2s infinite ease-in-out;
+            transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+
+        .candle-flame.extinguished {
+            opacity: 0;
+            transform: scale(0);
+            animation: none;
+        }
+
+        /* انیمیشن دود بعد از فوت کردن شمع */
+        @keyframes smokeRise {
+            0% { opacity: 0.8; transform: translateY(0) scale(0.8); }
+            100% { opacity: 0; transform: translateY(-35px) scale(1.8); }
+        }
+
+        .candle-smoke {
+            opacity: 0;
+        }
+
+        .candle-smoke.active {
+            animation: smokeRise 1.8s ease-out forwards;
+        }
+
+        /* استایل‌های پلیر ویس اختصاصی */
+        @keyframes voicePulseRing {
+            0% { transform: scale(1); opacity: 0.65; }
+            100% { transform: scale(1.55); opacity: 0; }
+        }
+
+        .voice-playing-ring::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 9999px;
+            background: linear-gradient(135deg, #FF75A0, #E09F9D);
+            animation: voicePulseRing 1.6s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+            z-index: -1;
+        }
+
+        @keyframes waveBounce {
+            0%, 100% { transform: scaleY(1); }
+            50% { transform: scaleY(0.55); }
+        }
+
+        .wave-bar {
+            transform-origin: center;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .waveform-playing .wave-bar.is-played {
+            animation: waveBounce 0.9s ease-in-out infinite;
+        }
+
+        /* استایل کارت‌های چرخان (Flip Cards) */
+        .flip-card {
+            perspective: 1000px;
+            cursor: pointer;
+        }
+
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.75s cubic-bezier(0.34, 1.56, 0.64, 1);
+            transform-style: preserve-3d;
+        }
+
+        .flip-card.flipped .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 1.25rem;
+        }
+
+        .flip-card-back {
+            transform: rotateY(180deg);
+        }
+
+        /* درخشش ویژه کارت دهم */
+        @keyframes shimmerBorder {
+            0%, 100% { box-shadow: 0 12px 32px rgba(255, 117, 160, 0.22), 0 0 18px rgba(253, 224, 71, 0.28); }
+            50% { box-shadow: 0 16px 40px rgba(255, 117, 160, 0.34), 0 0 28px rgba(253, 224, 71, 0.48); }
+        }
+
+        .special-card-front {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 240, 246, 0.92) 55%, rgba(255, 249, 232, 0.9) 100%);
+            border: 2px solid rgba(245, 184, 105, 0.65);
+            animation: shimmerBorder 3.5s ease-in-out infinite;
+        }
+
+        .special-card-back {
+            background: linear-gradient(135deg, #D84374 0%, #E87A9E 52%, #E5A978 100%);
+            border: 2px solid rgba(255, 245, 210, 0.85);
+            box-shadow: 0 18px 40px rgba(216, 67, 116, 0.32);
+        }
+
+        /* ==================== استایل‌های اختصاصی بخش شبانه «آسمونِ ما» ==================== */
+        @keyframes nightBtnGlow {
+            0%, 100% {
+                box-shadow: 0 4px 18px rgba(20, 24, 56, 0.32), 0 0 12px rgba(253, 230, 138, 0.35);
+            }
+            50% {
+                box-shadow: 0 6px 24px rgba(20, 24, 56, 0.45), 0 0 22px rgba(253, 224, 71, 0.62);
+            }
+        }
+
+        .night-pill-btn {
+            background: linear-gradient(135deg, #141838 0%, #251e4a 100%);
+            border: 1px solid rgba(253, 230, 138, 0.6);
+            animation: nightBtnGlow 3.2s ease-in-out infinite;
+        }
+
+        .night-pill-btn:hover {
+            transform: translateY(-2px);
+            border-color: rgba(254, 240, 138, 0.9);
+        }
+
+        .night-sky-bg {
+            background-color: #060918;
+            background-image: radial-gradient(ellipse at top, #15122e 0%, #0d132b 48%, #060918 100%);
+        }
+
+        .night-glass-card {
+            background: rgba(15, 20, 42, 0.55);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(253, 224, 71, 0.28);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), 0 0 28px rgba(253, 224, 71, 0.08);
+        }
+
+        .night-gold-text {
+            background: linear-gradient(135deg, #FEF08A 0%, #FDE047 45%, #FFFBEB 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* تغییر استایل دکمه پیانو در حالت شب */
+        .music-btn-night {
+            background: rgba(15, 20, 42, 0.72) !important;
+            border-color: rgba(253, 224, 71, 0.4) !important;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 16px rgba(253, 224, 71, 0.16) !important;
+        }
+
+        /* ==================== استایل‌های ارتقای «آسمونِ ما» (پرده‌برداری و فانوس آرزو) ==================== */
+        .night-stagger {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .night-stagger.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @keyframes lanternAscend {
+            0% {
+                opacity: 0;
+                transform: translate(-50%, 0) scale(0.75);
+            }
+            15% {
+                opacity: 1;
+                transform: translate(-50%, -40px) scale(1.05);
+            }
+            75% {
+                opacity: 0.95;
+                transform: translate(-50%, -48vh) scale(0.92);
+            }
+            100% {
+                opacity: 0;
+                transform: translate(-50%, -78vh) scale(0.35);
+            }
+        }
+
+        .rising-wish-lantern {
+            position: fixed;
+            z-index: 55;
+            pointer-events: none;
+            animation: lanternAscend 2.9s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+        }
+
+        /* مخفی کردن کامل اسکرول‌بار بخش شب در موبایل و دستگاه‌های لمسی */
+        #nightSkyView {
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+            overscroll-behavior: contain;
+            -webkit-overflow-scrolling: touch;
+        }
+        #nightSkyView::-webkit-scrollbar {
+            display: none;
+            width: 0;
+            height: 0;
+        }
+
+        /* اسکرول‌بار سفارشی فقط روی دسکتاپ (با تفکیک کامل حالت صورتی و حالت شب) */
+        @media (hover: hover) and (pointer: fine) {
+            html:not(.night-mode-active)::-webkit-scrollbar,
+            body:not(.night-mode-active)::-webkit-scrollbar {
+                width: 8px;
+            }
+            html:not(.night-mode-active)::-webkit-scrollbar-track,
+            body:not(.night-mode-active)::-webkit-scrollbar-track {
+                background: #FFF0F5;
+            }
+            html:not(.night-mode-active)::-webkit-scrollbar-thumb,
+            body:not(.night-mode-active)::-webkit-scrollbar-thumb {
+                background: #F4A4C0;
+                border-radius: 9999px;
+            }
+            html:not(.night-mode-active)::-webkit-scrollbar-thumb:hover,
+            body:not(.night-mode-active)::-webkit-scrollbar-thumb:hover {
+                background: #FF75A0;
+            }
+
+            #nightSkyView {
+                scrollbar-width: thin;
+                scrollbar-color: rgba(253, 224, 71, 0.32) #060918;
+            }
+            #nightSkyView::-webkit-scrollbar {
+                display: block;
+                width: 7px;
+            }
+            #nightSkyView::-webkit-scrollbar-track {
+                background: #060918;
+            }
+            #nightSkyView::-webkit-scrollbar-thumb {
+                background: rgba(253, 224, 71, 0.32);
+                border-radius: 9999px;
+            }
+            #nightSkyView::-webkit-scrollbar-thumb:hover {
+                background: rgba(253, 224, 71, 0.55);
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen relative selection:bg-pink-300 selection:text-white">
+
+    <!-- بوم انیمیشن گلبرگ‌های صورتی و ستاره‌های درخشان در پس‌زمینه -->
+    <canvas id="petalsCanvas" class="fixed inset-0 pointer-events-none z-0"></canvas>
+
+    <!-- صفحه خوش‌آمدگویی اولیه (Welcome Overlay) -->
+    <div id="welcomeOverlay" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-gradient-to-br from-[#FFE8F0] via-[#FFD8E6] to-[#FAD0E0] transition-all duration-1000">
+        <div class="glass-card max-w-md w-full rounded-3xl p-8 text-center relative overflow-hidden border-2 border-white/80 shadow-2xl">
+            <div class="absolute -top-6 -right-6 w-24 h-24 bg-pink-300/30 rounded-full blur-xl"></div>
+            <div class="absolute -bottom-6 -left-6 w-28 h-28 bg-rose-300/30 rounded-full blur-xl"></div>
+
+            <!-- آیکون گرافیکی گل نرگس اختصاصی -->
+            <div class="w-24 h-24 mx-auto mb-5 animate-float flex items-center justify-center rounded-full bg-white/80 shadow-md border border-pink-200">
+                <svg viewBox="0 0 100 100" class="w-16 h-16">
+                    <ellipse cx="50" cy="22" rx="12" ry="20" fill="#FFFDFD" stroke="#F8BBD0" stroke-width="1.5"/>
+                    <ellipse cx="50" cy="78" rx="12" ry="20" fill="#FFFDFD" stroke="#F8BBD0" stroke-width="1.5"/>
+                    <ellipse cx="22" cy="50" rx="20" ry="12" fill="#FFFDFD" stroke="#F8BBD0" stroke-width="1.5"/>
+                    <ellipse cx="78" cy="50" rx="20" ry="12" fill="#FFFDFD" stroke="#F8BBD0" stroke-width="1.5"/>
+                    <ellipse cx="30" cy="30" rx="12" ry="18" transform="rotate(-45 30 30)" fill="#FFF5F8" stroke="#F8BBD0" stroke-width="1.5"/>
+                    <ellipse cx="70" cy="70" rx="12" ry="18" transform="rotate(-45 70 70)" fill="#FFF5F8" stroke="#F8BBD0" stroke-width="1.5"/>
+                    <ellipse cx="70" cy="30" rx="12" ry="18" transform="rotate(45 70 30)" fill="#FFF5F8" stroke="#F8BBD0" stroke-width="1.5"/>
+                    <ellipse cx="30" cy="70" rx="12" ry="18" transform="rotate(45 30 70)" fill="#FFF5F8" stroke="#F8BBD0" stroke-width="1.5"/>
+                    <circle cx="50" cy="50" r="14" fill="#FFD166" stroke="#FF75A0" stroke-width="2.5"/>
+                    <circle cx="50" cy="50" r="8" fill="#FF9EBB"/>
+                </svg>
+            </div>
+
+            <span class="inline-block px-4 py-1 rounded-full bg-pink-100 text-pink-600 text-xs font-semibold mb-3 tracking-wide">
+                یک دنیای کوچک فقط برای تو ✨
+            </span>
+
+            <h1 class="text-2xl sm:text-3xl font-black rose-gold-text mb-3 leading-snug">
+                تولدت مبارک نرگس قشنگم 🌸
+            </h1>
+
+            <p class="text-sm sm:text-base text-rose-900/80 mb-7 leading-relaxed">
+                امروز روزیه که دنیا با اومدن تو قشنگ‌تر شد. صدا رو باز کن و وارد هدیه کوچیکی شو که با تمام وجودم و عشقم برات ساختم...
+            </p>
+
+            <button id="enterGiftBtn" class="w-full py-4 px-6 rounded-2xl rose-gold-gradient text-white font-bold text-base sm:text-lg shadow-lg shadow-pink-400/40 hover:shadow-pink-500/60 hover:scale-[1.03] active:scale-[0.98] transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer">
+                <span>باز کردن هدیه تولد</span>
+                <span class="text-xl">✨</span>
+            </button>
+
+            <p class="text-[11px] text-rose-700/60 mt-4">
+                با لمس دکمه، ملودی پیانوی اختصاصی پخش می‌شه 🎹
+            </p>
+        </div>
+    </div>
+
+    <!-- نوار بالای شناور و مینیمال برای ورود به «آسمونِ ما» -->
+    <nav id="topNavBar" class="fixed top-3 inset-x-0 z-30 px-4 hidden opacity-0 transition-opacity duration-700">
+        <div class="max-w-5xl mx-auto glass-card rounded-full px-3.5 sm:px-5 py-2 flex items-center justify-between border border-pink-200/80 shadow-md">
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-pink-50/90 border border-pink-200/60 text-rose-900 text-xs sm:text-sm font-bold">
+                <span>🌸</span>
+                <span>دنیای عشق علی و نرگس</span>
+            </div>
+
+            <button id="openNightSkyBtn" type="button" class="night-pill-btn px-4 sm:px-5 py-2 rounded-full text-amber-100 text-xs sm:text-sm font-bold flex items-center gap-2 transition-all duration-300 cursor-pointer">
+                <svg class="w-3.5 h-3.5 text-amber-300 animate-pulse" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2L12 2z"/>
+                </svg>
+                <span>✨ آسمونِ ما</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- کنترلر شناور موزیک پیانو در گوشه صفحه (در هر دو محیط صورتی و شب قابل دسترس) -->
+    <div id="musicControlWrapper" class="fixed bottom-5 left-5 z-50 hidden">
+        <button id="toggleMusicBtn" class="glass-card px-4 py-3 rounded-full flex items-center gap-2.5 shadow-lg border border-pink-300/70 hover:scale-105 active:scale-95 transition-all cursor-pointer group">
+            <span id="musicEqualizer" class="flex items-end gap-0.5 h-4 w-4 justify-center">
+                <span class="eq-bar w-1 bg-pink-500 rounded-full h-2 animate-bounce transition-colors" style="animation-delay: 0s;"></span>
+                <span class="eq-bar w-1 bg-pink-600 rounded-full h-4 animate-bounce transition-colors" style="animation-delay: 0.2s;"></span>
+                <span class="eq-bar w-1 bg-pink-400 rounded-full h-3 animate-bounce transition-colors" style="animation-delay: 0.4s;"></span>
+            </span>
+            <span id="musicStatusText" class="text-xs sm:text-sm font-bold text-rose-800 transition-colors">پیانو در حال پخش 🎹</span>
+        </button>
+    </div>
+
+    <!-- محتوای اصلی وب‌سایت -->
+    <main id="mainContent" class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 pt-20 pb-24 opacity-0 transition-opacity duration-1000">
+
+        <!-- ۱. بخش هدر و قهرمان (Hero Section) -->
+        <header class="text-center mb-14 sm:mb-20 reveal-section">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-card text-pink-600 text-xs sm:text-sm font-semibold mb-5 shadow-sm">
+                <span>🌼</span>
+                <span>به افتخار روزی که خدا، بی‌خبر از من، قشنگ‌ترین هدیه‌ی زندگیم رو به دنیا آورد</span>
+                <span>🌼</span>
+            </div>
+
+            <div class="glass-card rounded-[2rem] p-6 sm:p-12 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-40 h-40 bg-pink-200/40 rounded-full blur-3xl -z-10"></div>
+                <div class="absolute bottom-0 left-0 w-48 h-48 bg-rose-200/40 rounded-full blur-3xl -z-10"></div>
+
+                <h1 class="text-3xl sm:text-5xl md:text-6xl font-black rose-gold-text mb-5 leading-tight">
+                    تولدت مبارک، نرگسِ من! 💖
+                </h1>
+
+                <p class="max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-rose-950/85 leading-relaxed font-normal mb-8">
+                    نرگسم، درسته که هنوز نتونستم حضوری ببینمت و بینمون فاصله‌ست، ولی با این حال، تو از هر کَس دیگه ای بهم نزدیک تری(: الان که دارم این بخش کد رو مینویسم، حدودا ۲۲ روزه که شب و روز فقط با فکر تو دارم روی این سایت کار میکنم تا امشب یه هدیه‌ی خیلی کوچیک از طرف من داشته باشی؛ تک‌تک کدها و کارهاش از اعماق قلبم فقط برای تو انجام شده. امیدوارم خوشت بیاد... 
+                    تولدت مبارک قشنگ ترین اتفاق زندگی من💕🌟
+                </p>
+
+                <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+                    <div class="px-5 py-2.5 rounded-2xl bg-white/80 border border-pink-200/80 text-rose-800 text-xs sm:text-sm font-semibold shadow-sm">
+                        🎂 قشنگ‌ترین ۲۸ آذر دنیا
+                    </div>
+                    <div class="px-5 py-2.5 rounded-2xl bg-white/80 border border-pink-200/80 text-rose-800 text-xs sm:text-sm font-semibold shadow-sm">
+                        🌸 بهترین گل نرگس
+                    </div>
+                    <div class="px-5 py-2.5 rounded-2xl bg-white/80 border border-pink-200/80 text-rose-800 text-xs sm:text-sm font-semibold shadow-sm">
+                        🌟 تا ابد کنارتم
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ۱.۵ بخش شمارشگر زنده آشنایی (۴ مهر ۱۴۰۵) و ویژه ۲۸ آذر -->
+        <section class="mb-16 sm:mb-24 reveal-section">
+            <div class="glass-card rounded-[2rem] p-6 sm:p-10 relative overflow-hidden border-2 border-pink-200/80">
+                <div class="absolute -top-10 -left-10 w-36 h-36 bg-pink-300/25 rounded-full blur-2xl pointer-events-none"></div>
+                <div class="absolute -bottom-10 -right-10 w-36 h-36 bg-rose-300/25 rounded-full blur-2xl pointer-events-none"></div>
+
+                <div class="text-center mb-7">
+                    <span class="inline-flex items-center gap-1.5 text-xs font-bold text-pink-600 bg-pink-100/90 px-4 py-1.5 rounded-full">
+                        <span>💞</span>
+                        <span>از قشنگ‌ترین اتفاق زندگی من: ۴ مهر ۱۴۰۵</span>
+                    </span>
+                    <h2 class="text-xl sm:text-3xl font-extrabold text-rose-950 mt-3 mb-2">
+                        هر ثانیه کنار نرگس بودن، تبدیل به قشنگ ترین خاطره من میشه ⏳✨
+                    </h2>
+                    <p class="text-xs sm:text-sm text-rose-800/80">
+                        مدت زمانی که از شروع داستان ما تو <strong class="text-pink-600 font-bold">۴ مهر ۱۴۰۵</strong> گذشته:
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-5 max-w-2xl mx-auto mb-6">
+                    <div class="bg-white/85 rounded-2xl p-4 sm:p-5 text-center border border-pink-200/90 shadow-sm">
+                        <div id="relDays" class="text-2xl sm:text-4xl font-black rose-gold-text mb-1">۰</div>
+                        <div class="text-xs sm:text-sm font-bold text-rose-800">روز</div>
+                    </div>
+                    <div class="bg-white/85 rounded-2xl p-4 sm:p-5 text-center border border-pink-200/90 shadow-sm">
+                        <div id="relHours" class="text-2xl sm:text-4xl font-black rose-gold-text mb-1">۰</div>
+                        <div class="text-xs sm:text-sm font-bold text-rose-800">ساعت</div>
+                    </div>
+                    <div class="bg-white/85 rounded-2xl p-4 sm:p-5 text-center border border-pink-200/90 shadow-sm">
+                        <div id="relMinutes" class="text-2xl sm:text-4xl font-black rose-gold-text mb-1">۰</div>
+                        <div class="text-xs sm:text-sm font-bold text-rose-800">دقیقه</div>
+                    </div>
+                    <div class="bg-white/85 rounded-2xl p-4 sm:p-5 text-center border border-pink-200/90 shadow-sm">
+                        <div id="relSeconds" class="text-2xl sm:text-4xl font-black text-pink-500 mb-1">۰</div>
+                        <div class="text-xs sm:text-sm font-bold text-rose-800">ثانیه</div>
+                    </div>
+                </div>
+
+                <div id="birthdayDateBanner" class="max-w-xl mx-auto rounded-2xl bg-gradient-to-r from-pink-100/90 via-white/90 to-rose-100/90 border border-pink-300/70 px-5 py-3.5 text-center shadow-sm">
+                    <p id="birthdayCountdownText" class="text-xs sm:text-sm font-bold text-rose-900">
+                        به افتخار ۲۸ آذر، روزی که فرشته‌ای مثل تو به دنیا اومد 🌸🎂
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ۲. بخش کیک تولد دیجیتال تعاملی (با شمع عدد ۱۹) -->
+        <section class="mb-16 sm:mb-24 reveal-section">
+            <div class="text-center mb-8">
+                <span class="inline-block text-xs font-bold text-pink-600 bg-pink-100 px-3.5 py-1 rounded-full mb-2">
+                    کیک تولد سفارشی ۲۸ آذر • تولد ۱۹ سالگی نرگسِ علی 🎀
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-rose-900 mb-2">
+                    یک آرزوی قشنگ کن و شمع ۱۹ سالگیت رو فوت کن 🎂
+                </h2>
+                <p class="text-sm sm:text-base text-rose-800/75">
+                    روی شمع‌ها بزن یا دکمه پایین رو لمس کن تا شمع‌های تولدت خاموش بشن
+                </p>
+            </div>
+
+            <div class="glass-card rounded-[2rem] p-6 sm:p-10 max-w-2xl mx-auto text-center relative overflow-hidden">
+                <div id="cakeContainer" class="relative w-64 sm:w-72 h-64 mx-auto my-2 cursor-pointer select-none" title="برای فوت کردن شمع‌ها کلیک کن">
+                    <svg viewBox="0 0 300 280" class="w-full h-full drop-shadow-xl">
+                        <!-- سایه زیر کیک -->
+                        <ellipse cx="150" cy="255" rx="125" ry="16" fill="rgba(216, 67, 116, 0.15)"/>
+                        
+                        <!-- پایه کیک (بشقاب رزگلد) -->
+                        <ellipse cx="150" cy="245" rx="115" ry="14" fill="#F8BBD0" stroke="#E09F9D" stroke-width="2"/>
+                        <ellipse cx="150" cy="242" rx="105" ry="10" fill="#FFF5F8"/>
+
+                        <!-- طبقه پایین کیک -->
+                        <rect x="55" y="175" width="190" height="65" rx="16" fill="#FF9EBB"/>
+                        <path d="M55 190 Q78 205 102 190 T150 190 T198 190 T245 190 L245 178 Q245 175 230 175 L70 175 Q55 175 55 178 Z" fill="#FFFDFD"/>
+                        
+                        <!-- مرواریدهای تزئینی طبقه پایین -->
+                        <circle cx="75" cy="228" r="4" fill="#FFFDFD"/>
+                        <circle cx="95" cy="228" r="4" fill="#FFFDFD"/>
+                        <circle cx="115" cy="228" r="4" fill="#FFFDFD"/>
+                        <circle cx="135" cy="228" r="4" fill="#FFFDFD"/>
+                        <circle cx="155" cy="228" r="4" fill="#FFFDFD"/>
+                        <circle cx="175" cy="228" r="4" fill="#FFFDFD"/>
+                        <circle cx="195" cy="228" r="4" fill="#FFFDFD"/>
+                        <circle cx="215" cy="228" r="4" fill="#FFFDFD"/>
+
+                        <!-- طبقه بالای کیک -->
+                        <rect x="80" y="120" width="140" height="58" rx="14" fill="#FFB8D0"/>
+                        <path d="M80 132 Q97 148 115 132 T150 132 T185 132 T220 132 L220 124 Q220 120 206 120 L94 120 Q80 120 80 124 Z" fill="#FFFDFD"/>
+                        
+                        <!-- نشان ۱۹ درخشان روی طبقه بالا -->
+                        <rect x="132" y="143" width="36" height="24" rx="12" fill="#FFFDFD" opacity="0.92"/>
+                        <text x="150" y="160" text-anchor="middle" font-size="14" font-weight="900" fill="#D84374">۱۹</text>
+                        <text x="102" y="160" font-size="13" fill="#FF5C8D">🌸</text>
+                        <text x="184" y="160" font-size="13" fill="#FF5C8D">🌸</text>
+
+                        <!-- شمع عدد 1 (چپ) -->
+                        <g id="candle1">
+                            <!-- پایه کوچک شمع -->
+                            <rect x="122" y="114" width="14" height="6" rx="3" fill="#FFFDFD"/>
+                            <!-- بدنه عدد 1 -->
+                            <path d="M126 76 L132 70 L132 114 L125 114 L125 82 L120 86 L118 81 Z" fill="#FF75A0" stroke="#FFFDFD" stroke-width="1.8" stroke-linejoin="round"/>
+                            <!-- فتیله -->
+                            <line x1="129" y1="70" x2="129" y2="63" stroke="#5C2238" stroke-width="2" stroke-linecap="round"/>
+                            <!-- شعله -->
+                            <g class="candle-flame" style="transform-origin: 129px 63px;">
+                                <path d="M129 39 C137 50 137 60 129 63 C121 60 121 50 129 39 Z" fill="#FF9E00"/>
+                                <path d="M129 46 C133 53 133 59 129 61 C125 59 125 53 129 46 Z" fill="#FFF3B0"/>
+                            </g>
+                            <!-- دود -->
+                            <circle class="candle-smoke" cx="129" cy="56" r="5.5" fill="#D8C3CC"/>
+                        </g>
+
+                        <!-- شمع عدد 9 (راست) -->
+                        <g id="candle2">
+                            <!-- پایه کوچک شمع -->
+                            <rect x="160" y="114" width="16" height="6" rx="3" fill="#FFFDFD"/>
+                            <!-- بدنه عدد 9 -->
+                            <path d="M174 84 C174 75 168 70 161 70 C154 70 149 75 149 82 C149 89 154 94 161 94 C164 94 166 93 168 91 C167 99 163 105 156 107 L158 113 C168 110 174 100 174 84 Z M161 87 C158 87 156 85 156 82 C156 79 158 77 161 77 C164 77 167 79 167 82 C167 85 164 87 161 87 Z" fill="#FFD166" stroke="#FF75A0" stroke-width="2" stroke-linejoin="round"/>
+                            <!-- فتیله -->
+                            <line x1="162" y1="70" x2="162" y2="63" stroke="#5C2238" stroke-width="2" stroke-linecap="round"/>
+                            <!-- شعله -->
+                            <g class="candle-flame" style="transform-origin: 162px 63px;">
+                                <path d="M162 39 C170 50 170 60 162 63 C154 60 154 50 162 39 Z" fill="#FF9E00"/>
+                                <path d="M162 46 C166 53 166 59 162 61 C158 59 158 53 162 46 Z" fill="#FFF3B0"/>
+                            </g>
+                            <!-- دود -->
+                            <circle class="candle-smoke" cx="162" cy="56" r="5.5" fill="#D8C3CC"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <div class="mt-4 flex flex-col items-center gap-4">
+                    <button id="blowCandlesBtn" class="px-7 py-3.5 rounded-2xl rose-gold-gradient text-white font-bold text-sm sm:text-base shadow-lg shadow-pink-400/35 hover:scale-105 active:scale-95 transition-all cursor-pointer">
+                        فوت کردن شمع‌ها و آرزو کردن 🌬️✨
+                    </button>
+
+                    <div id="wishCelebrationMsg" class="hidden mt-2 p-5 rounded-2xl bg-pink-50/95 border border-pink-300 text-rose-900 max-w-lg mx-auto transition-all duration-500">
+                        <p class="font-extrabold text-base sm:text-lg text-pink-600 mb-1.5">
+                            تولدت مبارک قشنگ‌ترین متولد ۲۸ آذر! 🎉💖
+                        </p>
+                        <p class="text-xs sm:text-sm leading-relaxed text-rose-900/85">
+                            بزرگ‌ترین آرزوی من برای ۱۹ سالگیت اینه که همیشه بخندی، دلت آروم باشه و هر روز بیشتر از دیروز حس کنی چقدر برام باارزشی.
+                        </p>
+                        <button id="relightCandlesBtn" class="mt-3 text-xs font-semibold text-pink-600 underline hover:text-pink-800 cursor-pointer">
+                            دوباره شمع‌ها رو روشن کن 🕯️
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ۳. بخش جدید: پلیر ویس اختصاصی -->
+        <section class="mb-16 sm:mb-24 reveal-section">
+            <div class="text-center mb-8">
+                <span id="voiceBadge" class="inline-block text-xs font-bold text-pink-600 bg-pink-100 px-3.5 py-1 rounded-full">
+                    ساعت ۰۰:۰۰ • صدای من برای تو
+                </span>
+                <h2 id="voiceHeading" class="text-2xl sm:text-3xl font-extrabold text-rose-900 mt-3 mb-2">
+                    خوشحالم اولین صدایی که تو ۱۹ سالگیت میشنوی، صدای منه🥹❤️
+                </h2>
+                <p id="voiceSubheading" class="text-sm sm:text-base text-rose-800/75 max-w-xl mx-auto">
+                    صدا رو یکم زیاد کن و دکمه پخش رو بزن؛ یه تبریک کوتاه و خودمونی برات ضبط کردم
+                </p>
+            </div>
+
+            <div class="glass-card rounded-[2rem] p-6 sm:p-8 max-w-2xl mx-auto relative overflow-hidden border-2 border-pink-200/80">
+                <!-- هاله‌های تزئینی لطیف -->
+                <div class="absolute -top-12 -right-12 w-36 h-36 bg-pink-300/25 rounded-full blur-2xl pointer-events-none"></div>
+                <div class="absolute -bottom-12 -left-12 w-36 h-36 bg-rose-300/25 rounded-full blur-2xl pointer-events-none"></div>
+
+                <audio id="voiceAudioEl" preload="metadata" class="hidden"></audio>
+
+                <!-- ردیف عنوان ویس و دکمه سرعت پخش -->
+                <div class="flex items-center justify-between gap-3 mb-6 relative z-10">
+                    <div class="flex items-center gap-3 min-w-0">
+                        <div class="w-11 h-11 rounded-2xl bg-pink-100/90 border border-pink-200 flex items-center justify-center text-xl shrink-0 shadow-sm">
+                            🎙️
+                        </div>
+                        <div class="min-w-0">
+                            <h3 id="voiceTitle" class="text-sm sm:text-base font-extrabold text-rose-950 truncate">
+                                یه ویس کوتاه از طرف خوش شانس ترین پسر دنیا❤️
+                            </h3>
+                            <p id="voiceFooterNote" class="text-[11px] sm:text-xs text-rose-700/80 truncate">
+                                این فقط شروع روز تولدته... بقیه‌ش باشه برای بعد ✨
+                            </p>
+                        </div>
+                    </div>
+
+                    <button id="voiceSpeedBtn" type="button" class="px-3 py-1.5 rounded-full bg-white/85 border border-pink-200 text-pink-600 text-xs font-extrabold hover:bg-pink-50 active:scale-95 transition-all shrink-0 cursor-pointer" title="تغییر سرعت پخش">
+                        ۱x
+                    </button>
+                </div>
+
+                <!-- بدنه اصلی پلیر: دکمه پخش + ویو ۳۲ میله‌ای تلگرامی -->
+                <div class="bg-white/75 rounded-2xl p-4 sm:p-5 border border-pink-200/75 shadow-inner relative z-10">
+                    <div class="flex items-center gap-4">
+                        <!-- دکمه دایره‌ای پخش/توقف -->
+                        <button id="voicePlayBtn" type="button" aria-label="پخش یا توقف ویس" class="relative w-14 h-14 sm:w-16 sm:h-16 rounded-full rose-gold-gradient text-white flex items-center justify-center shadow-lg shadow-pink-400/40 hover:scale-105 active:scale-95 transition-all shrink-0 cursor-pointer">
+                            <!-- آیکون پخش -->
+                            <svg id="voicePlayIcon" class="w-6 h-6 sm:w-7 sm:h-7 translate-x-0.5" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5.14v14l11-7-11-7z"/>
+                            </svg>
+                            <!-- آیکون توقف -->
+                            <svg id="voicePauseIcon" class="w-6 h-6 sm:w-7 sm:h-7 hidden" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M6 5h4v14H6V5zm8 0h4v14h-4V5z"/>
+                            </svg>
+                        </button>
+
+                        <!-- کانتینر ویو و زمان (چپ به راست مثل تلگرام) -->
+                        <div class="flex-1 min-w-0">
+                            <div id="voiceWaveform" dir="ltr" class="h-12 flex items-center justify-between gap-[3px] sm:gap-1 cursor-pointer select-none py-1" title="برای جابه‌جایی زمان، روی موج صدا کلیک کن">
+                                <!-- ۳۲ میله‌ی موج صدا با جاوااسکریپت ساخته می‌شوند -->
+                            </div>
+                            <div class="flex items-center justify-between text-[11px] sm:text-xs font-bold text-rose-800/80 mt-1.5" dir="ltr">
+                                <span id="voiceCurrentTime">۰۰:۰۰</span>
+                                <span id="voiceDuration">۰۰:۰۰</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- پیام راهنمای درون‌صفحه‌ای (در صورت خالی بودن فایل صوتی) -->
+                <p id="voiceHelperMsg" class="hidden mt-4 text-center text-xs sm:text-sm font-medium text-pink-700 bg-pink-50/90 border border-pink-200 rounded-xl px-4 py-2.5">
+                    فایل voice.mp3 پیدا نشد! مطمئن شو فایل voice.mp3 دقیقاً کنار index.html آپلود شده باشه 🎙️
+                </p>
+
+                <!-- دکمه تست فایل ویس (فقط وقتی audioSrc در SITE_CONFIG خالی باشد نمایش داده می‌شود) -->
+                <div id="voiceTestWrapper" class="mt-4 flex justify-center relative z-10">
+                    <label for="voiceFileInput" class="px-4 py-2 rounded-full bg-pink-50 hover:bg-pink-100 border border-pink-200/90 text-pink-600 text-xs font-bold transition-all cursor-pointer inline-flex items-center gap-1.5">
+                        <span>🎵 تست فایل ویس از گوشی یا سیستم</span>
+                    </label>
+                    <input id="voiceFileInput" type="file" accept="audio/*" class="hidden">
+                </div>
+            </div>
+        </section>
+
+        <!-- ۴. بخش ارتقایافته: ۱۰ کارت چرخان «دلیل‌هایی که عاشقتم» -->
+        <section class="mb-16 sm:mb-24 reveal-section">
+            <div class="text-center mb-8">
+                <span class="text-xs font-bold text-pink-600 bg-pink-100 px-3.5 py-1 rounded-full">فقط ۱۰ تا از هزاران دلیل</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-rose-900 mt-3 mb-2">
+                    چرا اینقدر عاشقتم نرگس؟ 💖
+                </h2>
+                <p class="text-sm sm:text-base text-rose-800/75 mb-5">
+                    روی هر کارت بزن تا پشتش رو ببینی
+                </p>
+
+                <!-- بج و نوار پیشرفت باز کردن ۱۰ دلیل -->
+                <div class="max-w-xs mx-auto glass-card rounded-2xl px-4 py-3 border border-pink-200/80">
+                    <div class="flex items-center justify-between text-xs font-bold text-rose-900 mb-2">
+                        <span id="reasonsProgressText">۰ از ۱۰ دلیل باز شده ✨</span>
+                        <span id="reasonsProgressPercent" class="text-pink-600">۰٪</span>
+                    </div>
+                    <div class="w-full h-2 rounded-full bg-pink-100 overflow-hidden">
+                        <div id="reasonsProgressBar" class="h-full rounded-full rose-gold-gradient transition-all duration-500" style="width: 0%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- گرید ۱۰ کارت (کارت ۱ تا ۹ معمولی + کارت ۱۰ عریض و ویژه) -->
+            <div id="reasonsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- کارت‌ها از SITE_CONFIG.loveReasons رندر می‌شوند -->
+            </div>
+
+            <!-- کارت سورپرایز بعد از باز شدن هر ۱۰ دلیل -->
+            <div id="allReasonsUnlockedCard" class="hidden mt-7 glass-card rounded-3xl p-6 sm:p-7 text-center border-2 border-amber-300/70 bg-gradient-to-r from-pink-50/95 via-white/95 to-amber-50/95 shadow-xl transition-all duration-700">
+                <div class="text-2xl mb-2">👑💖✨</div>
+                <p class="text-sm sm:text-base font-extrabold text-rose-950 leading-relaxed">
+                    همه‌ی ۱۰ دلیل رو دیدی، ولی راستش هزار تا دلیل دیگه هم هست که تو هیچ صفحه‌ای جا نمی‌شه... 💖✨
+                </p>
+            </div>
+        </section>
+
+        <!-- ۵. کارت دعوت سینمایی به بخش شبانه «آسمونِ ما» -->
+        <section class="mb-14 reveal-section">
+            <div class="night-sky-bg rounded-[2rem] p-7 sm:p-12 text-center relative overflow-hidden border border-amber-200/35 shadow-2xl">
+                <div class="absolute -top-12 right-10 w-36 h-36 bg-amber-300/10 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-12 left-10 w-40 h-40 bg-indigo-400/15 rounded-full blur-3xl pointer-events-none"></div>
+
+                <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-amber-300/10 border border-amber-200/30 text-amber-200 text-xs font-semibold mb-4">
+                    ✨ سورپرایز آخرِ امشب
+                </span>
+
+                <h2 class="text-2xl sm:text-4xl font-black night-gold-text mb-3 leading-snug">
+                    آماده‌ای بریم زیر آسمونِ خودمون؟ 🌙✨
+                </h2>
+
+                <p class="text-xs sm:text-base text-slate-200/85 max-w-lg mx-auto leading-relaxed mb-7">
+                    یه گوشه‌ی آروم و پرستاره برات آماده کردم؛ با یه قاب خاص از من و تو و حرف‌های دلم برای نوزده‌سالگیت...
+                </p>
+
+                <button id="finaleOpenNightBtn" type="button" class="px-8 py-4 rounded-full bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-300 text-[#0b1026] font-black text-sm sm:text-base shadow-[0_0_28px_rgba(253,224,71,0.45)] hover:scale-105 active:scale-95 transition-all cursor-pointer inline-flex items-center gap-2">
+                    <span>ورود به آسمونِ ما</span>
+                    <span>✨</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- فوتر عاشقانه -->
+        <footer class="text-center pt-8 border-t border-pink-200/60">
+            <p class="text-sm sm:text-base font-bold text-rose-900 mb-1">
+                ساخته‌شده با تمام عشق، فقط برای نرگس 🌸
+            </p>
+            <p class="text-xs text-rose-700/70">
+                تولدت مبارک قشنگ‌ترین اتفاق زندگیم ✨
+            </p>
+        </footer>
+    </main>
+
+    <!-- ==================== محیط شبانه: «✨ آسمونِ ما» ==================== -->
+    <section id="nightSkyView" class="fixed inset-0 z-40 overflow-y-auto night-sky-bg opacity-0 pointer-events-none transition-opacity duration-700 ease-out">
+        <!-- بوم اختصاصی ستاره‌های زرد و آتیش‌بازی‌های رنگی -->
+        <canvas id="nightSkyCanvas" class="fixed inset-0 pointer-events-none z-0"></canvas>
+
+        <!-- هدر چسبان بالای محیط شب -->
+        <div class="sticky top-0 z-20 px-4 py-3 bg-[#060918]/65 backdrop-blur-md border-b border-amber-200/15">
+            <div class="max-w-3xl mx-auto flex items-center justify-between gap-2">
+                <button id="closeNightSkyBtn" type="button" class="px-3.5 sm:px-4 py-2 rounded-full bg-white/10 hover:bg-white/15 border border-amber-200/25 text-amber-100 text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center gap-1.5">
+                    <span>🌸 بازگشت به صفحه اصلی</span>
+                </button>
+
+                <div class="text-left flex flex-col items-end">
+                    <span class="text-xs sm:text-sm font-bold text-amber-200">✨ آسمونِ ما</span>
+                    <span class="text-[10px] sm:text-xs text-slate-300/75 hidden sm:inline">هر جای آسمون بزنی آتیش‌بازی می‌شه 🎆</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- مرحله ۱: پرده‌برداری سینمایی ورود به آسمونِ ما -->
+        <div id="nightRevealIntro" class="min-h-[calc(100vh-4.2rem)] flex items-center justify-center px-4 py-12 relative z-10 transition-all duration-700">
+            <div class="max-w-md w-full text-center flex flex-col items-center">
+                <!-- هلال ماه و ستاره‌های درخشان -->
+                <div class="w-24 h-24 mb-6 rounded-full bg-amber-300/10 border border-amber-200/30 flex items-center justify-center shadow-[0_0_40px_rgba(253,224,71,0.22)] animate-float">
+                    <svg viewBox="0 0 80 80" class="w-14 h-14" fill="none" aria-hidden="true">
+                        <path d="M49 14C34 16 23 28 23 43C23 58 35 69 50 69C56 69 61 67 66 63C52 64 40 53 40 39C40 28 44 19 49 14Z" fill="#FDE047"/>
+                        <path d="M58 18L59.6 22.8L64.4 24.4L59.6 26L58 30.8L56.4 26L51.6 24.4L56.4 22.8L58 18Z" fill="#FEF08A"/>
+                        <circle cx="20" cy="24" r="1.8" fill="#FEF08A"/>
+                        <circle cx="62" cy="44" r="1.4" fill="#FDE047"/>
+                    </svg>
+                </div>
+
+                <span id="nightIntroBadge" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-amber-300/10 border border-amber-200/30 text-amber-200 text-xs sm:text-sm font-medium mb-4">
+                    ✨ زیرِ این آسمون، فقط من و تو
+                </span>
+
+                <h2 id="nightIntroTitle" class="text-2xl sm:text-4xl font-black night-gold-text mb-3 leading-snug">
+                    یه لحظه چشماتو ببند...
+                </h2>
+
+                <p id="nightIntroSubtitle" class="text-sm sm:text-base text-slate-200/85 leading-relaxed mb-8 max-w-sm">
+                    به آسمونِ نوزده‌سالگیت خوش اومدی نرگس قشنگم 🌙
+                </p>
+
+                <button id="revealNightContentBtn" type="button" class="px-8 py-4 rounded-full bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-300 text-[#0b1026] font-black text-sm sm:text-base shadow-[0_0_32px_rgba(253,224,71,0.5)] hover:scale-105 active:scale-95 transition-all cursor-pointer">
+                    ✨ روشن کردن آسمونِ ما
+                </button>
+            </div>
+        </div>
+
+        <!-- محتوای مرکزی محیط شب (پس از پرده‌برداری با انیمیشن پلکانی ظاهر می‌شود) -->
+        <div id="nightSkyContent" class="hidden max-w-2xl mx-auto px-4 pt-8 pb-28 relative z-10">
+            <!-- هدر مینیمال شب -->
+            <div class="text-center mb-8 night-stagger">
+                <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-amber-300/10 border border-amber-200/30 text-amber-200 text-xs sm:text-sm font-medium mb-4">
+                    ✨ زیرِ این آسمون، فقط من و تو
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-black night-gold-text mb-3 leading-snug">
+                    آسمونِ شبِ نوزده‌سالگیت 🌙
+                </h2>
+                <p class="text-xs sm:text-sm text-slate-300/85 leading-relaxed max-w-md mx-auto">
+                    دور از همیم، ولی امشب زیر یه آسمونیم...🌠
+                </p>
+                <p class="text-[11px] text-amber-200/70 mt-2 sm:hidden">
+                    هر جای آسمون بزنی آتیش‌بازی می‌شه 🎆
+                </p>
+            </div>
+
+            <!-- مرحله ۲: کارت قاب عکس دونفره (نسبت ۳:۴ هماهنگ با عکس عمودی نهایی + قابلیت زوم تمام‌صفحه) -->
+            <div class="night-glass-card rounded-3xl p-4 sm:p-5 mb-8 max-w-lg mx-auto night-stagger">
+                <div class="relative aspect-[3/4] w-full rounded-2xl overflow-hidden bg-gradient-to-b from-[#0b1026] to-[#131736] border border-amber-200/25 flex flex-col items-center justify-center group">
+                    <img id="coupleNightPhoto" src="" alt="عکس دونفره‌ی ما زیر ستاره‌ها" class="hidden w-full h-full object-cover object-center rounded-2xl cursor-zoom-in transition-transform duration-500 group-hover:scale-[1.02]">
+
+                    <!-- نشانگر کوچک زوم روی عکس -->
+                    <span id="photoZoomHint" class="hidden absolute bottom-3 left-3 px-3 py-1 rounded-full bg-[#060918]/70 backdrop-blur-sm border border-amber-200/30 text-amber-100 text-[11px] font-medium pointer-events-none">
+                        🔍 لمس برای بزرگ‌نمایی
+                    </span>
+
+                    <!-- جایگزین مینیمال و شیک تا زمان قرار دادن عکس -->
+                    <div id="couplePhotoPlaceholder" class="p-6 text-center flex flex-col items-center justify-center gap-3">
+                        <svg viewBox="0 0 80 80" class="w-16 h-16 text-amber-300 drop-shadow-[0_0_12px_rgba(253,224,71,0.45)]" fill="none">
+                            <path d="M48 16C34 18 24 30 24 44C24 58 35 68 49 68C55 68 60 66 64 62C51 63 40 53 40 40C40 29 44 21 48 16Z" fill="#FDE047" opacity="0.9"/>
+                            <circle cx="56" cy="24" r="2.2" fill="#FEF08A"/>
+                            <circle cx="20" cy="24" r="1.5" fill="#FEF08A"/>
+                            <path d="M51 39C51 36.8 52.8 35 55 35C56.4 35 57.6 35.8 58.2 36.9C58.8 35.8 60 35 61.4 35C63.6 35 65.4 36.8 65.4 39C65.4 43 58.2 47 58.2 47C58.2 47 51 43 51 39Z" fill="#FB7185"/>
+                        </svg>
+                        <h3 class="text-base sm:text-lg font-bold text-amber-100">
+                            قاب عکس دونفره‌ی ما ✨
+                        </h3>
+                        <p class="text-xs sm:text-sm text-slate-300/80 max-w-xs leading-relaxed">
+                            اینجا قراره قشنگ‌ترین عکسِ من و تو بشینه...
+                        </p>
+                    </div>
+                </div>
+
+                <!-- زیرنویس قاب و دکمه تست انتخاب عکس -->
+                <div class="mt-4 flex flex-col sm:flex-row items-center justify-between gap-3 px-1">
+                    <p id="couplePhotoCaption" class="text-xs sm:text-sm font-medium text-amber-100/90">
+                        امن ترین لحظه دنیا: وقتی سرت رو شونه‌مه🌙
+                    </p>
+                    <div id="couplePhotoTestWrapper">
+                        <label for="couplePhotoInput" class="px-3.5 py-1.5 rounded-full bg-amber-300/10 hover:bg-amber-300/20 border border-amber-200/35 text-amber-200 text-xs font-semibold transition-all cursor-pointer inline-block">
+                            📷 تست و انتخاب عکس روی قاب
+                        </label>
+                        <input id="couplePhotoInput" type="file" accept="image/*" class="hidden">
+                    </div>
+                </div>
+            </div>
+
+            <!-- مرحله ۳: کارت پیام‌های دل -->
+            <div class="night-glass-card rounded-3xl p-6 sm:p-8 text-right mb-8 night-stagger">
+                <div class="flex items-center justify-center gap-2.5 mb-5">
+                    <span class="text-amber-300 text-sm">✦</span>
+                    <h3 class="text-lg sm:text-2xl font-extrabold night-gold-text">
+                        چند تا حرفِ دلی... 💛
+                    </h3>
+                    <span class="text-amber-300 text-sm">✦</span>
+                </div>
+
+                <div class="h-px w-full bg-gradient-to-r from-transparent via-amber-300/45 to-transparent mb-6"></div>
+
+                <!-- پاراگراف‌ها از SITE_CONFIG.nightMessages بارگذاری می‌شوند -->
+                <div id="nightMessagesContainer" class="space-y-5 text-sm sm:text-base text-slate-100/90 leading-8 font-normal"></div>
+            </div>
+
+            <!-- مرحله ۵: بخش ارسال آرزوی واقعی ۱۹ سالگی به آسمون -->
+            <div class="night-glass-card rounded-3xl p-6 sm:p-8 text-center mb-8 night-stagger">
+                <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-amber-300/10 border border-amber-200/30 text-amber-200 text-xs font-semibold mb-3">
+                    🌠 آرزوی واقعیِ خودت
+                </div>
+                <h3 class="text-lg sm:text-2xl font-extrabold night-gold-text mb-2">
+                    آرزوی ۱۹ سالگیتو بفرست به آسمون 🌠
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-300/80 mb-5 max-w-md mx-auto leading-relaxed">
+                    یه آرزوی قشنگ بنویس تا تبدیل به یه ستاره‌ی طلایی بشه و توی آسمونِ ما بدرخشه
+                </p>
+
+                <div class="max-w-md mx-auto space-y-3">
+                    <input id="wishInput" type="text" maxlength="120" placeholder="یه آرزوی قشنگ برای ۱۹ سالگیت بنویس..." class="w-full px-4 py-3.5 rounded-2xl bg-[#070b1e]/85 border border-amber-200/35 text-amber-50 placeholder-slate-400 text-sm focus:outline-none focus:border-amber-300 focus:ring-2 focus:ring-amber-300/20 transition-all text-right">
+
+                    <button id="sendWishSkyBtn" type="button" class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-300 text-[#0b1026] font-extrabold text-sm shadow-[0_0_24px_rgba(253,224,71,0.4)] hover:scale-[1.02] active:scale-[0.98] transition-all cursor-pointer">
+                        🌠 فرستادن آرزو به آسمون
+                    </button>
+
+                    <button id="sendSecretWishBtn" type="button" class="text-xs text-amber-200/80 hover:text-amber-200 underline underline-offset-4 transition-colors cursor-pointer pt-1">
+                        یا یه آرزوی پنهانی توی دلم بفرست 💛
+                    </button>
+                </div>
+
+                <p id="nightWishToast" class="mt-4 text-xs sm:text-sm text-amber-200 font-medium opacity-0 transition-opacity duration-500 min-h-[1.5rem]">
+                    آرزوت راهی آسمون شد نرگس قشنگم... ایشالا همشون برآورده شن ✨💛
+                </p>
+
+                <!-- لیست ستاره‌های آرزوی ارسال‌شده -->
+                <div id="sentWishesSection" class="hidden mt-6 pt-5 border-t border-amber-200/15 text-right">
+                    <p class="text-xs font-bold text-amber-200/90 mb-3 text-center">
+                        ستاره‌های آرزوی تو ✨
+                    </p>
+                    <div id="sentWishesList" class="flex flex-wrap items-center justify-center gap-2"></div>
+                </div>
+            </div>
+
+            <!-- دکمه مینیمال تماشای دوباره لحظه ورود -->
+            <div class="text-center night-stagger">
+                <button id="replayRevealBtn" type="button" class="px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 border border-amber-200/20 text-amber-200/80 hover:text-amber-200 text-xs font-medium transition-all cursor-pointer">
+                    ✨ تماشای دوباره‌ی لحظه‌ی ورود به آسمون
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- لایت‌باکس بزرگ‌نمایی تمام‌صفحه عکس دونفره -->
+    <div id="photoLightbox" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-[#040612]/90 backdrop-blur-md">
+        <button id="closeLightboxBtn" type="button" aria-label="بستن بزرگ‌نمایی" class="absolute top-5 left-5 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 border border-amber-200/35 text-amber-100 text-lg font-bold flex items-center justify-center transition-all cursor-pointer">
+            ✕
+        </button>
+        <img id="lightboxImg" src="" alt="بزرگ‌نمایی عکس دونفره" class="max-w-full max-h-[88vh] rounded-2xl border border-amber-200/35 shadow-2xl object-contain">
+    </div>
+
+    <script>
+        /* =========================================================================
+           تنظیمات مرکزی سایت (SITE_CONFIG)
+           فایل ویس (voice.mp3) و عکس دونفره (couple.jpg) وصل شدند!
+           حتماً اسم فایل‌هات توی گیت‌هاب دقیقاً با حروف کوچک همین‌طوری باشه.
+           ========================================================================= */
+        const SITE_CONFIG = {
+            // ۱. تاریخ‌های مهم (فرمت ISO با ساعت ایران)
+            dates: {
+                metDateISO: '2026-09-26T00:00:00+03:30',        // ۴ مهر ۱۴۰۵
+                birthdayStartISO: '2026-12-19T00:00:00+03:30',  // ۲۸ آذر ۱۴۰۵
+                birthdayEndISO: '2026-12-20T00:00:00+03:30'     // پایان ۲۸ آذر ۱۴۰۵
+            },
+
+            // ۲. تنظیمات پلیر ویس اختصاصی
+            voiceNote: {
+                audioSrc: "voice.mp3",
+                badge: "ساعت ۰۰:۰۰ • صدای من برای تو",
+                heading: "خوشحالم اولین صدایی که تو ۱۹ سالگیت میشنوی، صدای منه🥹❤️",
+                subheading: "صدا رو یکم زیاد کن و دکمه پخش رو بزن؛ یه تبریک کوتاه و خودمونی برات ضبط کردم",
+                title: "یه ویس کوتاه از طرف خوش شانس ترین پسر دنیا❤️",
+                footerNote: "این فقط شروع روز تولدته... بقیه‌ش باشه برای بعد ✨"
+            },
+
+            // ۳. تنظیمات عکس دونفره در بخش «آسمونِ ما»
+            couplePhoto: {
+                src: "couple.jpg",
+                caption: "امن ترین لحظه دنیا: وقتی سرت رو شونه‌مه🌙"
+            },
+
+            // ۴. ۱۰ دلیل دوست داشتن (کارت دهم به صورت ویژه و عریض نمایش داده می‌شه)
+            loveReasons: [
+                {
+                    frontTitle: "دلیل اول 💖",
+                    frontSub: "لمس کن تا ببینی",
+                    backText: "کنار تو اصلاً لازم نیست نقش بازی کنم یا همش حواسم باشه چی بگم که بد برداشت نشه. با تو می‌تونم دقیقاً خود خودم باشم، با همه‌ی اخلاقام، و این حسِ راحتی رو پیش هیچ‌کس دیگه تجربه نکرده بودم."
+                },
+                {
+                    frontTitle: "دلیل دوم ✨",
+                    frontSub: "لمس کن تا ببینی",
+                    backText: "وسطای روز یا وقتایی که اعصابم خورده یا حوصله‌ی کسیو ندارم، فقط کافیه بیام تلگرام و ببینم پیام دادی. نمی‌دونم چیکار می‌کنی، ولی همون لحظه کلِ کلافگی و خستگیِ روزم از سرم می‌پره."
+                },
+                {
+                    frontTitle: "دلیل سوم 🌙",
+                    frontSub: "لمس کن تا ببینی",
+                    backText: "قبلا بهت گفتم، از ۴ مهر به بعد یه عادتِ جدید پیدا کردم؛ شدی اولین کسی که دلم می‌خواد همه‌چی رو براش تعریف کنم و آخرین کسی که دلم میخواد ازش خداحافظی کنم."
+                },
+                {
+                    frontTitle: "دلیل چهارم 💫",
+                    frontSub: "لمس کن تا ببینی",
+                    backText: "با تو اصلاً متوجهِ گذرِ زمان نمی‌شم. ممکنه چندساعت راجب ساده‌ترین و بی‌ربط‌ترین چیزای روزمره حرف بزنیم، ولی بازم یه لحظه هم حوصله‌م سر نره؛ چون مهم نیست موضوع چیه، مهم اینه که اون طرفِ بحث تویی."
+                },
+                {
+                    frontTitle: "دلیل پنجم 🌸",
+                    frontSub: "لمس کن تا ببینی",
+                    backText: "وقتی با ذوق میای از یه اتفاقِ کوچیکِ روزمرت برام تعریف می‌کنی، نمی‌دونی چه حالی میشم. بی‌ریا بودنت و اون انرژیِ قشنگی که تو وجودته یه جوری حالمو خوب می‌کنه که ناخودآگاه فقط میخوام یجا بشینم و لبخند بزنم."
+                },
+                {
+                    frontTitle: "دلیل ششم 🤍",
+                    frontSub: "لمس کن تا ببینی",
+                    backText: "یکی از ویژگی هات که واقعا برام با ارزشه، همین صادق بودن و بی شیله‌پیله بودنته. اینکه هر چی تو دلت هست رو صاف و راحت می‌گی، باعث شده هیچ شکی تو دلم نباشه و همیشه خیالم راحت باشه."
+                },
+                {
+                    frontTitle: "دلیل هفتم 🎀",
+                    frontSub: "لمس کن تا ببینی",
+                    backText: "وقتایی که دلخور میشی یا بخاطر یسری حساسیت‌های دخترونه‌ت قهر می‌کنی، بازم اصلاً دلم نمی‌آد ازت ناراحت بمونم. برعکس، همون موقع‌ها بیشتر می‌فهمم که چقدر برام مهمی و چقدر دلم می‌خواد همیشه حالت خوب باشه."
+                },
+                {
+                    frontTitle: "دلیل هشتم 🌱",
+                    frontSub: "لمس کن تا ببینی",
+                    backText: "از وقتی اومدی تو زندگیم، خیلی جدی‌تر به آینده نگاه می‌کنم. شاید خودت متوجهش نباشی، ولی تو ناخودآگاه بهم انگیزه میدی که بیشتر تلاش کنم، چون دلم می‌خواد هر چی زودتر اون روزی برسه که واقعاً کنارت باشم."
+                },
+                {
+                    frontTitle: "دلیل نهم 🏡",
+                    frontSub: "لمس کن تا ببینی",
+                    backText: "آخرِ شبا که همه‌جا ساکت می‌شه، فکر کردن به تو قشنگ ترین بخشِ شبمه. میدونی، واقعا رابطمون رو یه رابطه معمولی نمیدونم؛ راستش پیش تو یه جور حسِ امنیت دارم، یه حسیه که نمیتونم توصیفش کنم."
+                },
+                {
+                    isSpecial: true,
+                    frontTitle: "۱۰ • فراتر از همه‌ی دلیل‌ها 👑💛",
+                    frontSub: "لمس کن تا ببینی ✨",
+                    backText: "راستش اگه بخوام عمیق‌ترین حسِ دلم رو بی‌تعارف بگم، دوست داشتن تو واقعا وابسته به یه لیست از معیارهای مختلف که از قبل تعیین شده باشن نیست. من خودِ خام و خالصِ «نرگس سیفی» رو دوست دارم؛ با همه ی ویژگی هاش. برای من دیگه هیچ معیاری جز «نرگس سیفی بودن» معنی نداره. همین 💛"
+                }
+            ],
+
+            // ۵. پیام‌های دل در بخش «آسمونِ ما»
+            nightMessages: [
+                "سلام به قشنگ‌ترین متولد ۲۸ آذر دنیا... نرگسِ من، امشب که وارد ۱۹ سالگیت می‌شی، دلم نخواست تبریکم فقط یه پیامِ ساده تو چت باشه که فردا بین بقیه‌ی پیام‌ها گم بشه. می‌خواستم یه جای موندگار فقط برای خودمون بسازم تا هر وقت خواستی، برگردی اینجا و این حرف‌ها رو بخونی.",
+                "راستشو بخوای، اگه کسی قبل از ۴ مهر بهم می‌گفت قراره یه نفر از راهِ دور بیاد و بشه دلیلِ لبخندِ هر روزم و آروم‌ترین فکرِ آخرِ شبم، شاید باورش برام سخت بود. ولی تو اومدی و خیلی راحت، بدون اینکه حتی تلاشی کنی، شدی قشنگ‌ترین اتفاقِ زندگیم. از وقتی تو هستی، روز و شبام رنگ و بوی متفاوتی گرفتن.",
+                "می‌دونم رابطه‌ی از راهِ دور سختی‌های خودشو داره؛ می‌دونم بعضی شب‌ها دلتنگی اذیت می‌کنه و جای خالیِ همو خیلی حس می‌کنیم. امشب هم که شبِ تولدته، نبودنِ حضوری کنارِت سخت‌ترین بخششه. ولی می‌خوام یه چیزو مطمئن باشی: این فاصله موقتیه، اما حسی که به تو دارم نه موقتیه و نه معمولی. من رو تو و آینده‌مون حساب باز کردم.",
+                "برای همین تو این حدود ۲۰ و چند روزی که گذشت، تمام وقت و فکرم رو گذاشتم که این هدیه‌ی کوچیک رو برات بسازم. شاید در مقایسه با ارزشی که تو برام داری چیز خیلی بزرگی نباشه، ولی تک‌تک بخش‌هاش از اعماق قلبم اومده. دوست داشتم اولین دقایقِ ۱۹ سالگیت با صدای من و تو فضایی شروع شه که فقط به اسمِ تو ساخته شده.",
+                "میدونی، تو خیلی باارزش‌تر و قشنگ‌تر از اونی هستی که خودت فکر می‌کنی. مهربونیت، بی‌ریا بودنت، خنده‌هات و حتی حساسیت‌های دخترونه‌ت چیزایی هستن که باعث میشن هر روز بیشتر از دیروز عاشقت بشم. ممنونم که کنارمی، ممنونم که بهم اعتماد کردی و گذاشتی تو دلت جا داشته باشم.",
+                "برای ۱۹ سالگیت آرزو می‌کنم هر چی قشنگی و آرامشه سهمِ تو باشه. آرزو می‌کنم هیچ غمی تو چشمات نمونه، همه‌ی آرزوهایی که همین پایین به آسمون می‌فرستی یکی‌یکی واقعی بشن، و سالِ بعد همین موقع، دیگه از پشتِ صفحه نه، واقعاً کنارت باشم و تولد ۲۰ سالگیت رو با هم جشن بگیریم.",
+                "خیلی بیشتر از اونی که تو این چند پاراگراف جا بشه دوستت دارم.",
+                "تولدت مبارک، همه‌کسِ من 💛✨",
+                "— علی"
+            ],
+
+            // ۶. متن‌های پرده‌برداری سینمایی ورود به «آسمونِ ما»
+            nightIntro: {
+                badge: "✨ زیرِ این آسمون، فقط من و تو",
+                title: "یه لحظه چشماتو ببند...",
+                subtitle: "به آسمونِ نوزده‌سالگیت خوش اومدی نرگس قشنگم 🌙",
+                buttonText: "✨ روشن کردن آسمونِ ما"
+            }
+        };
+
+        /* =========================================================================
+           تبدیل اعداد انگلیسی به فارسی
+           ========================================================================= */
+        function toPersianDigits(num) {
+            const persianDigits = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+            return String(num).replace(/\d/g, d => persianDigits[Number(d)]);
+        }
+
+        function formatPersianTime(sec) {
+            if (!isFinite(sec) || sec < 0) return '۰۰:۰۰';
+            const m = Math.floor(sec / 60);
+            const s = Math.floor(sec % 60);
+            return `${toPersianDigits(String(m).padStart(2, '0'))}:${toPersianDigits(String(s).padStart(2, '0'))}`;
+        }
+
+        /* =========================================================================
+           موتور تولید صدای پیانوی عاشقانه و ملایم (Web Audio API)
+           ========================================================================= */
+        class RomanticPianoPlayer {
+            constructor() {
+                this.ctx = null;
+                this.isPlaying = false;
+                this.timerId = null;
+                this.stepIndex = 0;
+
+                const N = {
+                    F3: 174.61, A3: 220.00, C4: 261.63, D4: 293.66, E4: 329.63,
+                    F4: 349.23, G4: 392.00, A4: 440.00, Bb4: 466.16, C5: 523.25,
+                    D5: 587.33, E5: 659.25, F5: 698.46, G5: 783.99, A5: 880.00
+                };
+
+                this.sequence = [
+                    { notes: [N.F3, N.A4], dur: 1.8 },
+                    { notes: [N.C4], dur: 1.2 },
+                    { notes: [N.F4, N.C5], dur: 1.8 },
+                    { notes: [N.A4], dur: 1.2 },
+                    { notes: [N.G4, N.Bb4], dur: 2.0 },
+                    { notes: [N.F4, N.A4], dur: 2.2 },
+
+                    { notes: [N.C4, N.G4], dur: 1.8 },
+                    { notes: [N.E4], dur: 1.2 },
+                    { notes: [N.G4, N.C5], dur: 1.8 },
+                    { notes: [N.Bb4], dur: 1.2 },
+                    { notes: [N.A4, N.C5], dur: 2.0 },
+                    { notes: [N.F4, N.A4], dur: 2.4 },
+
+                    { notes: [N.C4, N.C5], dur: 0.9 },
+                    { notes: [N.C5], dur: 0.9 },
+                    { notes: [N.F4, N.D5], dur: 1.6 },
+                    { notes: [N.A4, N.C5], dur: 1.6 },
+                    { notes: [N.Bb4, N.F5], dur: 1.6 },
+                    { notes: [N.A4, N.E5], dur: 2.5 },
+
+                    { notes: [N.C4, N.C5], dur: 0.9 },
+                    { notes: [N.C5], dur: 0.9 },
+                    { notes: [N.G4, N.D5], dur: 1.6 },
+                    { notes: [N.Bb4, N.C5], dur: 1.6 },
+                    { notes: [N.C5, N.G5], dur: 1.6 },
+                    { notes: [N.F4, N.F5], dur: 2.8 }
+                ];
+            }
+
+            init() {
+                if (!this.ctx) {
+                    const AudioContext = window.AudioContext || window.webkitAudioContext;
+                    this.ctx = new AudioContext();
+                }
+                if (this.ctx.state === 'suspended') {
+                    this.ctx.resume();
+                }
+            }
+
+            playPianoNote(freq, duration) {
+                if (!this.ctx || !this.isPlaying) return;
+
+                const now = this.ctx.currentTime;
+                const osc1 = this.ctx.createOscillator();
+                const osc2 = this.ctx.createOscillator();
+                const gainNode = this.ctx.createGain();
+                const filter = this.ctx.createBiquadFilter();
+
+                osc1.type = 'sine';
+                osc1.frequency.setValueAtTime(freq, now);
+
+                osc2.type = 'triangle';
+                osc2.frequency.setValueAtTime(freq * 2, now);
+
+                filter.type = 'lowpass';
+                filter.frequency.setValueAtTime(1100, now);
+                filter.frequency.exponentialRampToValueAtTime(350, now + duration);
+
+                const osc2Gain = this.ctx.createGain();
+                osc2Gain.gain.setValueAtTime(0.06, now);
+
+                gainNode.gain.setValueAtTime(0.0001, now);
+                gainNode.gain.linearRampToValueAtTime(0.14, now + 0.04);
+                gainNode.gain.exponentialRampToValueAtTime(0.0008, now + duration + 0.8);
+
+                osc1.connect(filter);
+                osc2.connect(osc2Gain);
+                osc2Gain.connect(filter);
+                filter.connect(gainNode);
+                gainNode.connect(this.ctx.destination);
+
+                osc1.start(now);
+                osc2.start(now);
+                osc1.stop(now + duration + 0.9);
+                osc2.stop(now + duration + 0.9);
+            }
+
+            start() {
+                this.init();
+                if (this.isPlaying) return;
+                this.isPlaying = true;
+                this.scheduleNext();
+            }
+
+            scheduleNext() {
+                if (!this.isPlaying) return;
+                const current = this.sequence[this.stepIndex];
+                current.notes.forEach(freq => this.playPianoNote(freq, current.dur));
+                this.stepIndex = (this.stepIndex + 1) % this.sequence.length;
+                this.timerId = setTimeout(() => this.scheduleNext(), current.dur * 480);
+            }
+
+            stop() {
+                this.isPlaying = false;
+                if (this.timerId) {
+                    clearTimeout(this.timerId);
+                    this.timerId = null;
+                }
+            }
+
+            toggle() {
+                if (this.isPlaying) {
+                    this.stop();
+                    return false;
+                } else {
+                    this.start();
+                    return true;
+                }
+            }
+        }
+
+        const pianoPlayer = new RomanticPianoPlayer();
+
+        /* =========================================================================
+           افکت بارش گلبرگ‌های صورتی، ستاره‌ها و کاغذ رنگی جشن
+           ========================================================================= */
+        const canvas = document.getElementById('petalsCanvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        let confettiParticles = [];
+        let petalsRunning = true;
+        let petalsRafId = null;
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        class Petal {
+            constructor() { this.reset(true); }
+            reset(initial = false) {
+                this.x = Math.random() * canvas.width;
+                this.y = initial ? Math.random() * canvas.height : -20;
+                this.size = Math.random() * 8 + 6;
+                this.speedY = Math.random() * 1.1 + 0.5;
+                this.speedX = Math.random() * 0.8 - 0.4;
+                this.angle = Math.random() * Math.PI * 2;
+                this.spin = (Math.random() - 0.5) * 0.03;
+                this.isSparkle = Math.random() > 0.72;
+                const colors = ['#FF9EBB', '#FFC2D6', '#FF75A0', '#FAD2E1', '#FFE5EC'];
+                this.color = colors[Math.floor(Math.random() * colors.length)];
+            }
+            update() {
+                this.y += this.speedY;
+                this.x += this.speedX + Math.sin(this.angle) * 0.4;
+                this.angle += this.spin;
+                if (this.y > canvas.height + 20) this.reset(false);
+            }
+            draw() {
+                ctx.save();
+                ctx.translate(this.x, this.y);
+                ctx.rotate(this.angle);
+                if (this.isSparkle) {
+                    ctx.fillStyle = 'rgba(255, 215, 130, 0.85)';
+                    ctx.beginPath();
+                    ctx.arc(0, 0, this.size * 0.32, 0, Math.PI * 2);
+                    ctx.fill();
+                } else {
+                    ctx.fillStyle = this.color;
+                    ctx.globalAlpha = 0.75;
+                    ctx.beginPath();
+                    ctx.ellipse(0, 0, this.size, this.size * 0.55, 0, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+                ctx.restore();
+            }
+        }
+
+        function initPetals() {
+            particles = [];
+            const count = window.innerWidth < 640 ? 28 : 48;
+            for (let i = 0; i < count; i++) particles.push(new Petal());
+        }
+
+        function burstConfetti() {
+            const colors = ['#FF75A0', '#FFD166', '#FF9EBB', '#FFFDFD', '#E09F9D'];
+            for (let i = 0; i < 95; i++) {
+                confettiParticles.push({
+                    x: canvas.width / 2 + (Math.random() - 0.5) * 140,
+                    y: canvas.height / 2,
+                    vx: (Math.random() - 0.5) * 12,
+                    vy: (Math.random() - 1.2) * 11 - 2,
+                    size: Math.random() * 7 + 4,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    angle: Math.random() * 360,
+                    spin: (Math.random() - 0.5) * 0.2,
+                    life: 1.0
+                });
+            }
+        }
+
+        function animateCanvas() {
+            if (!petalsRunning) return;
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            particles.forEach(p => { p.update(); p.draw(); });
+
+            for (let i = confettiParticles.length - 1; i >= 0; i--) {
+                const c = confettiParticles[i];
+                c.x += c.vx;
+                c.y += c.vy;
+                c.vy += 0.25;
+                c.angle += c.spin;
+                c.life -= 0.012;
+
+                if (c.life <= 0) {
+                    confettiParticles.splice(i, 1);
+                    continue;
+                }
+
+                ctx.save();
+                ctx.translate(c.x, c.y);
+                ctx.rotate(c.angle);
+                ctx.globalAlpha = Math.max(0, c.life);
+                ctx.fillStyle = c.color;
+                ctx.fillRect(-c.size / 2, -c.size / 2, c.size, c.size * 0.6);
+                ctx.restore();
+            }
+
+            petalsRafId = requestAnimationFrame(animateCanvas);
+        }
+
+        function pausePetals() {
+            petalsRunning = false;
+            if (petalsRafId) {
+                cancelAnimationFrame(petalsRafId);
+                petalsRafId = null;
+            }
+        }
+
+        function resumePetals() {
+            if (petalsRunning) return;
+            petalsRunning = true;
+            animateCanvas();
+        }
+
+        initPetals();
+        animateCanvas();
+
+        /* =========================================================================
+           شمارشگر زنده روزهای آشنایی (۴ مهر ۱۴۰۵) و وضعیت تولد (۲۸ آذر)
+           ========================================================================= */
+        const metDate = new Date(SITE_CONFIG.dates.metDateISO);
+        const birthdayDate1405 = new Date(SITE_CONFIG.dates.birthdayStartISO);
+        const birthdayEnd1405 = new Date(SITE_CONFIG.dates.birthdayEndISO);
+
+        const relDaysEl = document.getElementById('relDays');
+        const relHoursEl = document.getElementById('relHours');
+        const relMinutesEl = document.getElementById('relMinutes');
+        const relSecondsEl = document.getElementById('relSeconds');
+        const birthdayCountdownText = document.getElementById('birthdayCountdownText');
+
+        function updateLiveCounters() {
+            const now = new Date();
+            const diffMs = Math.max(0, now - metDate);
+            const totalSeconds = Math.floor(diffMs / 1000);
+            const days = Math.floor(totalSeconds / 86400);
+            const hours = Math.floor((totalSeconds % 86400) / 3600);
+            const minutes = Math.floor((totalSeconds % 3600) / 60);
+            const seconds = totalSeconds % 60;
+
+            relDaysEl.textContent = toPersianDigits(days);
+            relHoursEl.textContent = toPersianDigits(String(hours).padStart(2, '0'));
+            relMinutesEl.textContent = toPersianDigits(String(minutes).padStart(2, '0'));
+            relSecondsEl.textContent = toPersianDigits(String(seconds).padStart(2, '0'));
+
+            if (now < birthdayDate1405) {
+                const bDiff = birthdayDate1405 - now;
+                const bDays = Math.floor(bDiff / (1000 * 60 * 60 * 24));
+                const bHours = Math.floor((bDiff / (1000 * 60 * 60)) % 24);
+                const bMins = Math.floor((bDiff / (1000 * 60)) % 60);
+
+                if (bDays > 0) {
+                    birthdayCountdownText.innerHTML = `🎂 تا جشن تولد <span class="text-pink-600">۲۸ آذر</span>: فقط <strong>${toPersianDigits(bDays)}</strong> روز و <strong>${toPersianDigits(bHours)}</strong> ساعت باقی مونده! ✨`;
+                } else {
+                    birthdayCountdownText.innerHTML = `🎂 کمتر از یک روز تا <span class="text-pink-600">۲۸ آذر</span> (${toPersianDigits(bHours)} ساعت و ${toPersianDigits(bMins)} دقیقه تا تولد نرگس قشنگم)! 💖`;
+                }
+            } else if (now >= birthdayDate1405 && now < birthdayEnd1405) {
+                birthdayCountdownText.innerHTML = `🎉 امروز <span class="text-pink-600">۲۸ آذر</span> روز تولد توئه نرگس قشنگم! هزاااااررر باررر تولدت مبارککککک 🌸💖`;
+            } else {
+                birthdayCountdownText.innerHTML = `🌸 به افتخار <span class="text-pink-600">۲۸ آذر</span>، قشنگ‌ترین روز تقویم 🎂💖`;
+            }
+        }
+
+        updateLiveCounters();
+        setInterval(updateLiveCounters, 1000);
+
+        /* =========================================================================
+           ورود به سایت، کنترل پیانو و انیمیشن اسکرول
+           ========================================================================= */
+        const welcomeOverlay = document.getElementById('welcomeOverlay');
+        const enterGiftBtn = document.getElementById('enterGiftBtn');
+        const mainContent = document.getElementById('mainContent');
+        const topNavBar = document.getElementById('topNavBar');
+        const musicControlWrapper = document.getElementById('musicControlWrapper');
+        const toggleMusicBtn = document.getElementById('toggleMusicBtn');
+        const musicStatusText = document.getElementById('musicStatusText');
+        const musicEqualizer = document.getElementById('musicEqualizer');
+        const themeColorMeta = document.getElementById('themeColorMeta');
+
+        function updatePianoUI(state) {
+            if (state === 'playing') {
+                musicStatusText.textContent = 'پیانو در حال پخش 🎹';
+                musicEqualizer.classList.remove('opacity-30');
+            } else if (state === 'voicePaused') {
+                musicStatusText.textContent = 'پیانو موقتاً متوقف شد 🎙️';
+                musicEqualizer.classList.add('opacity-30');
+            } else {
+                musicStatusText.textContent = 'پخش پیانو 🔇';
+                musicEqualizer.classList.add('opacity-30');
+            }
+        }
+
+        enterGiftBtn.addEventListener('click', () => {
+            pianoPlayer.start();
+            updatePianoUI('playing');
+
+            welcomeOverlay.classList.add('opacity-0', 'pointer-events-none', 'scale-105');
+            setTimeout(() => { welcomeOverlay.style.display = 'none'; }, 900);
+
+            mainContent.classList.remove('opacity-0');
+            musicControlWrapper.classList.remove('hidden');
+
+            topNavBar.classList.remove('hidden');
+            requestAnimationFrame(() => topNavBar.classList.remove('opacity-0'));
+
+            burstConfetti();
+        });
+
+        toggleMusicBtn.addEventListener('click', () => {
+            const playing = pianoPlayer.toggle();
+            updatePianoUI(playing ? 'playing' : 'stopped');
+        });
+
+        // انیمیشن ظاهر شدن نرم بخش‌ها حین اسکرول (Scroll Reveal)
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll('.reveal-section').forEach(sec => revealObserver.observe(sec));
+
+        /* =========================================================================
+           تعامل فوت کردن شمع‌های عدد ۱۹ کیک تولد
+           ========================================================================= */
+        const blowCandlesBtn = document.getElementById('blowCandlesBtn');
+        const relightCandlesBtn = document.getElementById('relightCandlesBtn');
+        const cakeContainer = document.getElementById('cakeContainer');
+        const wishCelebrationMsg = document.getElementById('wishCelebrationMsg');
+        let candlesBlown = false;
+
+        function blowOutCandles() {
+            if (candlesBlown) return;
+            candlesBlown = true;
+
+            document.querySelectorAll('.candle-flame').forEach(f => f.classList.add('extinguished'));
+            document.querySelectorAll('.candle-smoke').forEach(s => {
+                s.classList.remove('active');
+                void s.offsetWidth;
+                s.classList.add('active');
+            });
+
+            blowCandlesBtn.classList.add('hidden');
+            wishCelebrationMsg.classList.remove('hidden');
+            burstConfetti();
+        }
+
+        function relightCandles() {
+            candlesBlown = false;
+            document.querySelectorAll('.candle-flame').forEach(f => f.classList.remove('extinguished'));
+            document.querySelectorAll('.candle-smoke').forEach(s => s.classList.remove('active'));
+            wishCelebrationMsg.classList.add('hidden');
+            blowCandlesBtn.classList.remove('hidden');
+        }
+
+        blowCandlesBtn.addEventListener('click', blowOutCandles);
+        cakeContainer.addEventListener('click', blowOutCandles);
+        relightCandlesBtn.addEventListener('click', relightCandles);
+
+        /* =========================================================================
+           پلیر ویس اختصاصی (ویو ۳۲ میله‌ای + توقف هوشمند پیانو + سرعت پخش)
+           ========================================================================= */
+        const voiceAudioEl = document.getElementById('voiceAudioEl');
+        const voicePlayBtn = document.getElementById('voicePlayBtn');
+        const voicePlayIcon = document.getElementById('voicePlayIcon');
+        const voicePauseIcon = document.getElementById('voicePauseIcon');
+        const voiceWaveform = document.getElementById('voiceWaveform');
+        const voiceCurrentTimeEl = document.getElementById('voiceCurrentTime');
+        const voiceDurationEl = document.getElementById('voiceDuration');
+        const voiceSpeedBtn = document.getElementById('voiceSpeedBtn');
+        const voiceHelperMsg = document.getElementById('voiceHelperMsg');
+        const voiceTestWrapper = document.getElementById('voiceTestWrapper');
+        const voiceFileInput = document.getElementById('voiceFileInput');
+
+        // اعمال متن‌های ویس از SITE_CONFIG
+        document.getElementById('voiceBadge').textContent = SITE_CONFIG.voiceNote.badge;
+        document.getElementById('voiceHeading').textContent = SITE_CONFIG.voiceNote.heading;
+        document.getElementById('voiceSubheading').textContent = SITE_CONFIG.voiceNote.subheading;
+        document.getElementById('voiceTitle').textContent = SITE_CONFIG.voiceNote.title;
+        document.getElementById('voiceFooterNote').textContent = SITE_CONFIG.voiceNote.footerNote;
+
+        // ساخت ۳۲ میله‌ی ارگانیک برای موج صدا
+        const waveHeights = [
+            28, 46, 36, 72, 92, 60, 42, 84, 100, 68, 48, 78, 94, 56, 38, 86,
+            96, 64, 44, 76, 88, 52, 34, 70, 90, 62, 46, 80, 66, 42, 54, 30
+        ];
+        const waveBars = [];
+        waveHeights.forEach((h, i) => {
+            const bar = document.createElement('div');
+            bar.className = 'wave-bar flex-1 rounded-full bg-pink-200/90';
+            bar.style.height = `${h}%`;
+            bar.style.animationDelay = `${(i % 6) * 0.12}s`;
+            voiceWaveform.appendChild(bar);
+            waveBars.push(bar);
+        });
+
+        let hasAudioLoaded = false;
+        let pianoWasPlayingBeforeVoice = false;
+        let currentSpeed = 1;
+
+        if (SITE_CONFIG.voiceNote.audioSrc && SITE_CONFIG.voiceNote.audioSrc.trim() !== '') {
+            voiceAudioEl.src = SITE_CONFIG.voiceNote.audioSrc.trim();
+            voiceAudioEl.load();
+            hasAudioLoaded = true;
+            voiceTestWrapper.classList.add('hidden');
+        }
+
+        function updateWaveformProgress(ratio) {
+            const activeCount = Math.round(ratio * waveBars.length);
+            waveBars.forEach((bar, idx) => {
+                if (idx < activeCount) {
+                    bar.classList.remove('bg-pink-200/90');
+                    bar.classList.add('bg-pink-500', 'is-played');
+                } else {
+                    bar.classList.remove('bg-pink-500', 'is-played');
+                    bar.classList.add('bg-pink-200/90');
+                }
+            });
+        }
+
+        function setVoicePlayingUI(isPlaying) {
+            if (isPlaying) {
+                voicePlayIcon.classList.add('hidden');
+                voicePauseIcon.classList.remove('hidden');
+                voicePlayBtn.classList.add('voice-playing-ring');
+                voiceWaveform.classList.add('waveform-playing');
+            } else {
+                voicePlayIcon.classList.remove('hidden');
+                voicePauseIcon.classList.add('hidden');
+                voicePlayBtn.classList.remove('voice-playing-ring');
+                voiceWaveform.classList.remove('waveform-playing');
+            }
+        }
+
+        voiceAudioEl.addEventListener('loadedmetadata', () => {
+            voiceDurationEl.textContent = formatPersianTime(voiceAudioEl.duration);
+        });
+
+        voiceAudioEl.addEventListener('timeupdate', () => {
+            voiceCurrentTimeEl.textContent = formatPersianTime(voiceAudioEl.currentTime);
+            if (voiceAudioEl.duration > 0) {
+                updateWaveformProgress(voiceAudioEl.currentTime / voiceAudioEl.duration);
+            }
+        });
+
+        voiceAudioEl.addEventListener('play', () => {
+            setVoicePlayingUI(true);
+            voiceHelperMsg.classList.add('hidden');
+            if (pianoPlayer.isPlaying) {
+                pianoWasPlayingBeforeVoice = true;
+                pianoPlayer.stop();
+                updatePianoUI('voicePaused');
+            }
+        });
+
+        function handleVoiceStopOrEnd() {
+            setVoicePlayingUI(false);
+            if (pianoWasPlayingBeforeVoice) {
+                pianoWasPlayingBeforeVoice = false;
+                pianoPlayer.start();
+                updatePianoUI('playing');
+            }
+        }
+
+        voiceAudioEl.addEventListener('pause', handleVoiceStopOrEnd);
+        voiceAudioEl.addEventListener('ended', () => {
+            updateWaveformProgress(0);
+            voiceCurrentTimeEl.textContent = '۰۰:۰۰';
+            handleVoiceStopOrEnd();
+        });
+
+        voicePlayBtn.addEventListener('click', () => {
+            if (!hasAudioLoaded) {
+                voiceHelperMsg.classList.remove('hidden');
+                return;
+            }
+            if (voiceAudioEl.paused) {
+                voiceAudioEl.play().catch(() => {
+                    voiceHelperMsg.classList.remove('hidden');
+                });
+            } else {
+                voiceAudioEl.pause();
+            }
+        });
+
+        // کلیک یا لمس روی موج صدا برای جلو/عقب بردن ویس
+        voiceWaveform.addEventListener('click', (e) => {
+            if (!hasAudioLoaded || !voiceAudioEl.duration) return;
+            const rect = voiceWaveform.getBoundingClientRect();
+            const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+            voiceAudioEl.currentTime = ratio * voiceAudioEl.duration;
+            updateWaveformProgress(ratio);
+        });
+
+        // تغییر سرعت پخش (۱x / ۱.۵x)
+        voiceSpeedBtn.addEventListener('click', () => {
+            currentSpeed = currentSpeed === 1 ? 1.5 : 1;
+            voiceAudioEl.playbackRate = currentSpeed;
+            voiceSpeedBtn.textContent = currentSpeed === 1 ? '۱x' : '۱.۵x';
+        });
+
+        // تست فایل صوتی از گوشی یا سیستم
+        voiceFileInput.addEventListener('change', (e) => {
+            const file = e.target.files && e.target.files[0];
+            if (!file) return;
+            const url = URL.createObjectURL(file);
+            voiceAudioEl.src = url;
+            voiceAudioEl.load();
+            hasAudioLoaded = true;
+            voiceHelperMsg.classList.add('hidden');
+            updateWaveformProgress(0);
+            voiceCurrentTimeEl.textContent = '۰۰:۰۰';
+        });
+
+        /* =========================================================================
+           ساخت ۱۰ کارت چرخان «دلیل‌هایی که عاشقتم» + نوار پیشرفت و جشن تکمیل
+           ========================================================================= */
+        const reasonsGrid = document.getElementById('reasonsGrid');
+        const reasonsProgressText = document.getElementById('reasonsProgressText');
+        const reasonsProgressPercent = document.getElementById('reasonsProgressPercent');
+        const reasonsProgressBar = document.getElementById('reasonsProgressBar');
+        const allReasonsUnlockedCard = document.getElementById('allReasonsUnlockedCard');
+
+        const flippedIndices = new Set();
+        let allUnlockedCelebrated = false;
+
+        SITE_CONFIG.loveReasons.forEach((reason, idx) => {
+            const isSpecial = Boolean(reason.isSpecial);
+            const card = document.createElement('div');
+            card.className = isSpecial
+                ? 'flip-card h-[23rem] sm:h-72 lg:h-64 sm:col-span-2 lg:col-span-3 select-none'
+                : 'flip-card h-60 sm:h-64 select-none';
+
+            card.innerHTML = isSpecial
+                ? `
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front special-card-front">
+                            <span class="px-4 py-1 rounded-full bg-amber-100/90 border border-amber-300 text-amber-800 text-xs font-extrabold mb-3 shadow-sm">
+                                ✨ کارت ویژه ✨
+                            </span>
+                            <h3 class="text-xl sm:text-2xl font-black rose-gold-text mb-1.5">${reason.frontTitle}</h3>
+                            <p class="text-xs sm:text-sm text-pink-600 font-semibold">${reason.frontSub}</p>
+                        </div>
+                        <div class="flip-card-back special-card-back text-white">
+                            <span class="text-xl mb-2">👑💖</span>
+                            <p class="text-sm sm:text-base font-extrabold leading-relaxed max-w-2xl">
+                                «${reason.backText}»
+                            </p>
+                        </div>
+                    </div>
+                `
+                : `
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass-card border-2 border-pink-200/80 hover:border-pink-400 transition-colors">
+                            <span class="w-10 h-10 rounded-full bg-pink-100 text-pink-600 font-black flex items-center justify-center mb-3 shadow-sm">
+                                ${toPersianDigits(idx + 1)}
+                            </span>
+                            <h3 class="text-lg font-extrabold text-rose-950 mb-1">${reason.frontTitle}</h3>
+                            <p class="text-xs text-pink-600 font-medium">${reason.frontSub} ✨</p>
+                        </div>
+                        <div class="flip-card-back rose-gold-gradient text-white shadow-xl border-2 border-white/60">
+                            <p class="text-[13px] sm:text-sm font-bold leading-relaxed">
+                                «${reason.backText}»
+                            </p>
+                        </div>
+                    </div>
+                `;
+
+            card.addEventListener('click', () => {
+                card.classList.toggle('flipped');
+                if (!flippedIndices.has(idx)) {
+                    flippedIndices.add(idx);
+                    const total = SITE_CONFIG.loveReasons.length;
+                    const count = flippedIndices.size;
+                    const pct = Math.round((count / total) * 100);
+                    reasonsProgressText.textContent = `${toPersianDigits(count)} از ${toPersianDigits(total)} دلیل باز شده ✨`;
+                    reasonsProgressPercent.textContent = `${toPersianDigits(pct)}٪`;
+                    reasonsProgressBar.style.width = `${pct}%`;
+
+                    if (count === total && !allUnlockedCelebrated) {
+                        allUnlockedCelebrated = true;
+                        allReasonsUnlockedCard.classList.remove('hidden');
+                        burstConfetti();
+                    }
+                }
+            });
+
+            reasonsGrid.appendChild(card);
+        });
+
+        /* =========================================================================
+           محیط شبانه «✨ آسمونِ ما»: ستاره‌های زرد، آتیش‌بازی رنگی، قاب ۳:۴ و زوم
+           ========================================================================= */
+        const openNightSkyBtn = document.getElementById('openNightSkyBtn');
+        const finaleOpenNightBtn = document.getElementById('finaleOpenNightBtn');
+        const closeNightSkyBtn = document.getElementById('closeNightSkyBtn');
+        const nightSkyView = document.getElementById('nightSkyView');
+        const nightCanvas = document.getElementById('nightSkyCanvas');
+        const nightCtx = nightCanvas.getContext('2d');
+
+        const couplePhotoInput = document.getElementById('couplePhotoInput');
+        const couplePhotoTestWrapper = document.getElementById('couplePhotoTestWrapper');
+        const coupleNightPhoto = document.getElementById('coupleNightPhoto');
+        const couplePhotoPlaceholder = document.getElementById('couplePhotoPlaceholder');
+        const couplePhotoCaption = document.getElementById('couplePhotoCaption');
+        const photoZoomHint = document.getElementById('photoZoomHint');
+        const nightMessagesContainer = document.getElementById('nightMessagesContainer');
+        const nightRevealIntro = document.getElementById('nightRevealIntro');
+        const nightSkyContent = document.getElementById('nightSkyContent');
+        const revealNightContentBtn = document.getElementById('revealNightContentBtn');
+        const replayRevealBtn = document.getElementById('replayRevealBtn');
+
+        const wishInput = document.getElementById('wishInput');
+        const sendWishSkyBtn = document.getElementById('sendWishSkyBtn');
+        const sendSecretWishBtn = document.getElementById('sendSecretWishBtn');
+        const nightWishToast = document.getElementById('nightWishToast');
+        const sentWishesSection = document.getElementById('sentWishesSection');
+        const sentWishesList = document.getElementById('sentWishesList');
+
+        const photoLightbox = document.getElementById('photoLightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const closeLightboxBtn = document.getElementById('closeLightboxBtn');
+
+        // اعمال متن‌های پرده‌برداری از SITE_CONFIG
+        document.getElementById('nightIntroBadge').textContent = SITE_CONFIG.nightIntro.badge;
+        document.getElementById('nightIntroTitle').textContent = SITE_CONFIG.nightIntro.title;
+        document.getElementById('nightIntroSubtitle').textContent = SITE_CONFIG.nightIntro.subtitle;
+        revealNightContentBtn.textContent = SITE_CONFIG.nightIntro.buttonText;
+
+        // اعمال تنظیمات عکس و پیام‌های دل از SITE_CONFIG
+        couplePhotoCaption.textContent = SITE_CONFIG.couplePhoto.caption;
+        if (SITE_CONFIG.couplePhoto.src && SITE_CONFIG.couplePhoto.src.trim() !== '') {
+            coupleNightPhoto.src = SITE_CONFIG.couplePhoto.src.trim();
+            coupleNightPhoto.classList.remove('hidden');
+            photoZoomHint.classList.remove('hidden');
+            couplePhotoPlaceholder.classList.add('hidden');
+            couplePhotoTestWrapper.classList.add('hidden');
+        }
+
+        SITE_CONFIG.nightMessages.forEach((text, idx) => {
+            const p = document.createElement('p');
+            p.textContent = text;
+            if (idx === SITE_CONFIG.nightMessages.length - 1 && text.trim().startsWith('—')) {
+                p.className = 'text-left text-amber-200 font-bold pt-2 text-base sm:text-lg';
+            }
+            nightMessagesContainer.appendChild(p);
+        });
+
+        let nightActive = false;
+        let nightRafId = null;
+        let nightW = window.innerWidth;
+        let nightH = window.innerHeight;
+        let nightStars = [];
+        let nightWishStars = [];
+        let nightShootingStars = [];
+        let nightRockets = [];
+        let nightSparks = [];
+        let lastFireworkTime = 0;
+        let wishToastTimer = null;
+        let nightRevealed = false;
+        const nightStarColors = ['#FEF08A', '#FDE047', '#FACC15', '#FFFBEB'];
+        const nightFireworkPalette = ['#FDE047', '#FB7185', '#C084FC', '#38BDF8', '#FDBA74', '#6EE7B7'];
+
+        function resizeNightCanvas() {
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            nightW = window.innerWidth;
+            nightH = window.innerHeight;
+            nightCanvas.width = nightW * dpr;
+            nightCanvas.height = nightH * dpr;
+            nightCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            initNightStars();
+        }
+
+        function initNightStars() {
+            nightStars = [];
+            const count = nightW < 640 ? 95 : 125;
+            for (let i = 0; i < count; i++) {
+                nightStars.push({
+                    x: Math.random() * nightW,
+                    y: Math.random() * nightH,
+                    r: Math.random() * 1.45 + 0.35,
+                    baseAlpha: Math.random() * 0.55 + 0.3,
+                    speed: Math.random() * 0.018 + 0.006,
+                    phase: Math.random() * Math.PI * 2,
+                    hasHalo: Math.random() > 0.82,
+                    color: nightStarColors[Math.floor(Math.random() * nightStarColors.length)]
+                });
+            }
+        }
+
+        function spawnNightShootingStar(bright = false) {
+            nightShootingStars.push({
+                x: Math.random() * nightW * 0.75 + nightW * 0.15,
+                y: Math.random() * nightH * 0.32 + 20,
+                vx: -(Math.random() * 4.5 + (bright ? 7.5 : 5.5)),
+                vy: Math.random() * 2 + 1.8,
+                alpha: bright ? 1 : 0.85,
+                decay: bright ? 0.014 : 0.02,
+                width: bright ? 2.2 : 1.3
+            });
+        }
+
+        function launchNightFirework(targetX, targetY) {
+            const startX = targetX + (Math.random() - 0.5) * 90;
+            const startY = nightH + 12;
+            const color = nightFireworkPalette[Math.floor(Math.random() * nightFireworkPalette.length)];
+            const dx = targetX - startX;
+            const dy = targetY - startY;
+            const dist = Math.hypot(dx, dy) || 1;
+            const speed = 7.5 + Math.random() * 2.5;
+
+            nightRockets.push({
+                x: startX, y: startY,
+                vx: (dx / dist) * speed,
+                vy: (dy / dist) * speed,
+                targetY, color, trail: []
+            });
+        }
+
+        function burstNightFirework(x, y, mainColor) {
+            const count = 34 + Math.floor(Math.random() * 16);
+            const accentColor = nightFireworkPalette[Math.floor(Math.random() * nightFireworkPalette.length)];
+
+            for (let i = 0; i < count; i++) {
+                const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.18;
+                const speed = Math.random() * 3.3 + 1.1;
+                nightSparks.push({
+                    x, y, prevX: x, prevY: y,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed,
+                    alpha: 1,
+                    decay: Math.random() * 0.012 + 0.011,
+                    gravity: 0.032,
+                    friction: 0.972,
+                    size: Math.random() * 1.6 + 0.9,
+                    color: Math.random() > 0.72 ? accentColor : mainColor
+                });
+            }
+        }
+
+        function animateNightSky(timestamp) {
+            if (!nightActive) return;
+            nightCtx.clearRect(0, 0, nightW, nightH);
+
+            for (let i = 0; i < nightStars.length; i++) {
+                const s = nightStars[i];
+                s.phase += s.speed;
+                const alpha = Math.max(0.15, Math.min(1, s.baseAlpha + Math.sin(s.phase) * 0.32));
+
+                if (s.hasHalo) {
+                    nightCtx.beginPath();
+                    nightCtx.arc(s.x, s.y, s.r * 3.4, 0, Math.PI * 2);
+                    nightCtx.fillStyle = s.color;
+                    nightCtx.globalAlpha = alpha * 0.16;
+                    nightCtx.fill();
+                }
+
+                nightCtx.beginPath();
+                nightCtx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                nightCtx.fillStyle = s.color;
+                nightCtx.globalAlpha = alpha;
+                nightCtx.fill();
+            }
+
+            // ۱.۵ ستاره‌های طلاییِ آرزوهای ارسال‌شده توسط نرگس
+            for (let i = 0; i < nightWishStars.length; i++) {
+                const ws = nightWishStars[i];
+                ws.phase += 0.035;
+                const pulse = 0.72 + Math.sin(ws.phase) * 0.28;
+                const wx = ws.rx * nightW;
+                const wy = ws.ry * nightH;
+
+                nightCtx.beginPath();
+                nightCtx.arc(wx, wy, 10 * pulse, 0, Math.PI * 2);
+                nightCtx.fillStyle = '#FDE047';
+                nightCtx.globalAlpha = 0.16 * pulse;
+                nightCtx.fill();
+
+                nightCtx.beginPath();
+                nightCtx.arc(wx, wy, 3.1, 0, Math.PI * 2);
+                nightCtx.fillStyle = '#FFFBEB';
+                nightCtx.globalAlpha = 0.95;
+                nightCtx.fill();
+            }
+            nightCtx.globalAlpha = 1;
+
+            if (Math.random() < 0.004 && nightShootingStars.length < 2) {
+                spawnNightShootingStar(false);
+            }
+
+            for (let i = nightShootingStars.length - 1; i >= 0; i--) {
+                const st = nightShootingStars[i];
+                st.x += st.vx;
+                st.y += st.vy;
+                st.alpha -= st.decay;
+
+                if (st.alpha <= 0) {
+                    nightShootingStars.splice(i, 1);
+                    continue;
+                }
+
+                const grad = nightCtx.createLinearGradient(st.x, st.y, st.x - st.vx * 7, st.y - st.vy * 7);
+                grad.addColorStop(0, `rgba(254, 240, 138, ${st.alpha})`);
+                grad.addColorStop(1, 'rgba(254, 240, 138, 0)');
+
+                nightCtx.strokeStyle = grad;
+                nightCtx.lineWidth = st.width;
+                nightCtx.lineCap = 'round';
+                nightCtx.beginPath();
+                nightCtx.moveTo(st.x, st.y);
+                nightCtx.lineTo(st.x - st.vx * 7, st.y - st.vy * 7);
+                nightCtx.stroke();
+            }
+
+            if (timestamp - lastFireworkTime > 1400 + Math.random() * 1000) {
+                lastFireworkTime = timestamp;
+                launchNightFirework(nightW * (0.14 + Math.random() * 0.72), nightH * (0.14 + Math.random() * 0.36));
+            }
+
+            for (let i = nightRockets.length - 1; i >= 0; i--) {
+                const r = nightRockets[i];
+                r.trail.push({ x: r.x, y: r.y });
+                if (r.trail.length > 7) r.trail.shift();
+
+                r.x += r.vx;
+                r.y += r.vy;
+
+                for (let j = 0; j < r.trail.length; j++) {
+                    const pt = r.trail[j];
+                    nightCtx.beginPath();
+                    nightCtx.arc(pt.x, pt.y, 1.3, 0, Math.PI * 2);
+                    nightCtx.fillStyle = r.color;
+                    nightCtx.globalAlpha = (j / r.trail.length) * 0.6;
+                    nightCtx.fill();
+                }
+                nightCtx.globalAlpha = 1;
+
+                if (r.y <= r.targetY) {
+                    burstNightFirework(r.x, r.y, r.color);
+                    nightRockets.splice(i, 1);
+                }
+            }
+
+            for (let i = nightSparks.length - 1; i >= 0; i--) {
+                const p = nightSparks[i];
+                p.prevX = p.x;
+                p.prevY = p.y;
+                p.vx *= p.friction;
+                p.vy *= p.friction;
+                p.vy += p.gravity;
+                p.x += p.vx;
+                p.y += p.vy;
+                p.alpha -= p.decay;
+
+                if (p.alpha <= 0.02) {
+                    nightSparks.splice(i, 1);
+                    continue;
+                }
+
+                nightCtx.save();
+                nightCtx.globalAlpha = p.alpha;
+                nightCtx.strokeStyle = p.color;
+                nightCtx.lineWidth = p.size;
+                nightCtx.lineCap = 'round';
+                nightCtx.beginPath();
+                nightCtx.moveTo(p.prevX, p.prevY);
+                nightCtx.lineTo(p.x, p.y);
+                nightCtx.stroke();
+
+                nightCtx.fillStyle = p.color;
+                nightCtx.globalAlpha = p.alpha * 0.35;
+                nightCtx.beginPath();
+                nightCtx.arc(p.x, p.y, p.size * 2.1, 0, Math.PI * 2);
+                nightCtx.fill();
+                nightCtx.restore();
+            }
+
+            nightRafId = requestAnimationFrame(animateNightSky);
+        }
+
+        function setMusicButtonTheme(isNight) {
+            const bars = document.querySelectorAll('.eq-bar');
+            if (isNight) {
+                toggleMusicBtn.classList.add('music-btn-night');
+                musicStatusText.classList.remove('text-rose-800');
+                musicStatusText.classList.add('text-amber-200');
+                bars.forEach(b => {
+                    b.classList.remove('bg-pink-500', 'bg-pink-600', 'bg-pink-400');
+                    b.classList.add('bg-amber-300');
+                });
+            } else {
+                toggleMusicBtn.classList.remove('music-btn-night');
+                musicStatusText.classList.remove('text-amber-200');
+                musicStatusText.classList.add('text-rose-800');
+                bars.forEach((b, idx) => {
+                    b.classList.remove('bg-amber-300');
+                    b.classList.add(idx === 0 ? 'bg-pink-500' : idx === 1 ? 'bg-pink-600' : 'bg-pink-400');
+                });
+            }
+        }
+
+        function openNightSky() {
+            if (nightActive) return;
+            nightActive = true;
+
+            pausePetals();
+            canvas.style.visibility = 'hidden';
+            document.documentElement.classList.add('night-mode-active');
+            document.body.classList.add('night-mode-active');
+            if (themeColorMeta) themeColorMeta.setAttribute('content', '#060918');
+            setMusicButtonTheme(true);
+
+            resizeNightCanvas();
+            nightSkyView.scrollTop = 0;
+            nightSkyView.classList.remove('opacity-0', 'pointer-events-none');
+            nightSkyView.classList.add('opacity-100');
+
+            lastFireworkTime = performance.now();
+            nightRafId = requestAnimationFrame(animateNightSky);
+
+            if (!nightRevealed) {
+                showNightRevealIntro();
+            } else {
+                setTimeout(() => { if (nightActive) launchNightFirework(nightW * 0.25, nightH * 0.24); }, 350);
+                setTimeout(() => { if (nightActive) launchNightFirework(nightW * 0.75, nightH * 0.22); }, 750);
+            }
+        }
+
+        function showNightRevealIntro() {
+            nightRevealed = false;
+            nightSkyContent.classList.add('hidden');
+            nightSkyContent.querySelectorAll('.night-stagger').forEach(el => el.classList.remove('revealed'));
+            nightRevealIntro.classList.remove('hidden', 'opacity-0', 'pointer-events-none');
+            nightRevealIntro.classList.add('opacity-100');
+            nightSkyView.scrollTop = 0;
+        }
+
+        function triggerNightReveal() {
+            if (nightRevealed) return;
+            nightRevealed = true;
+
+            // آتیش‌بازی خوش‌آمدگویی طلایی و شهاب‌سنگ
+            const fanfare = [
+                { x: 0.22, y: 0.22, delay: 0 },
+                { x: 0.78, y: 0.2, delay: 160 },
+                { x: 0.5, y: 0.16, delay: 320 }
+            ];
+            fanfare.forEach(f => {
+                setTimeout(() => {
+                    if (nightActive) launchNightFirework(nightW * f.x, nightH * f.y);
+                }, f.delay);
+            });
+            spawnNightShootingStar(true);
+
+            nightRevealIntro.classList.remove('opacity-100');
+            nightRevealIntro.classList.add('opacity-0', 'pointer-events-none');
+
+            setTimeout(() => {
+                nightRevealIntro.classList.add('hidden');
+                nightSkyContent.classList.remove('hidden');
+                nightSkyView.scrollTop = 0;
+                const items = nightSkyContent.querySelectorAll('.night-stagger');
+                items.forEach((el, idx) => {
+                    setTimeout(() => el.classList.add('revealed'), idx * 140);
+                });
+            }, 620);
+        }
+
+        revealNightContentBtn.addEventListener('click', triggerNightReveal);
+        replayRevealBtn.addEventListener('click', showNightRevealIntro);
+
+        function closeNightSky() {
+            if (!nightActive) return;
+            nightActive = false;
+
+            nightSkyView.classList.remove('opacity-100');
+            nightSkyView.classList.add('opacity-0', 'pointer-events-none');
+
+            document.documentElement.classList.remove('night-mode-active');
+            document.body.classList.remove('night-mode-active');
+            if (themeColorMeta) themeColorMeta.setAttribute('content', '#FFF5F8');
+            canvas.style.visibility = '';
+            setMusicButtonTheme(false);
+
+            if (nightRafId) {
+                cancelAnimationFrame(nightRafId);
+                nightRafId = null;
+            }
+            resumePetals();
+        }
+
+        openNightSkyBtn.addEventListener('click', openNightSky);
+        finaleOpenNightBtn.addEventListener('click', openNightSky);
+        closeNightSkyBtn.addEventListener('click', closeNightSky);
+
+        // کلیک یا لمس روی فضای خالی آسمون شب برای آتیش‌بازی در همون نقطه
+        nightSkyView.addEventListener('click', (e) => {
+            if (
+                e.target.closest('button') ||
+                e.target.closest('label') ||
+                e.target.closest('input') ||
+                e.target.closest('.night-glass-card')
+            ) {
+                return;
+            }
+            launchNightFirework(e.clientX, e.clientY);
+        });
+
+        // پیش‌نمایش آنی عکس روی قاب دونفره
+        couplePhotoInput.addEventListener('change', (e) => {
+            const file = e.target.files && e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+                coupleNightPhoto.src = ev.target.result;
+                coupleNightPhoto.classList.remove('hidden');
+                photoZoomHint.classList.remove('hidden');
+                couplePhotoPlaceholder.classList.add('hidden');
+            };
+            reader.readAsDataURL(file);
+        });
+
+        // بزرگ‌نمایی تمام‌صفحه عکس دونفره (Lightbox)
+        coupleNightPhoto.addEventListener('click', () => {
+            if (!coupleNightPhoto.src) return;
+            lightboxImg.src = coupleNightPhoto.src;
+            photoLightbox.classList.remove('hidden');
+            photoLightbox.classList.add('flex');
+        });
+
+        function closeLightbox() {
+            photoLightbox.classList.add('hidden');
+            photoLightbox.classList.remove('flex');
+        }
+
+        closeLightboxBtn.addEventListener('click', closeLightbox);
+        photoLightbox.addEventListener('click', (e) => {
+            if (e.target === photoLightbox) closeLightbox();
+        });
+
+        // منطق ارسال آرزوی واقعی ۱۹ سالگی + فانوس طلایی + ذخیره در localStorage
+        const WISH_STORAGE_KEY = 'narges_19_night_wishes_v1';
+        let savedWishes = [];
+
+        function loadSavedWishes() {
+            try {
+                const raw = localStorage.getItem(WISH_STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    if (Array.isArray(parsed)) savedWishes = parsed;
+                }
+            } catch (err) {
+                savedWishes = [];
+            }
+
+            nightWishStars = savedWishes.map(w => ({
+                rx: w.rx,
+                ry: w.ry,
+                phase: Math.random() * Math.PI * 2
+            }));
+            renderWishPills();
+        }
+
+        function saveWishesToStorage() {
+            try {
+                localStorage.setItem(WISH_STORAGE_KEY, JSON.stringify(savedWishes));
+            } catch (err) {
+                // نادیده گرفتن خطای ذخیره‌سازی در حالت خصوصی مرورگر
+            }
+        }
+
+        function showWishToast(message) {
+            nightWishToast.textContent = message;
+            nightWishToast.classList.remove('opacity-0');
+            nightWishToast.classList.add('opacity-100');
+            clearTimeout(wishToastTimer);
+            wishToastTimer = setTimeout(() => {
+                nightWishToast.classList.remove('opacity-100');
+                nightWishToast.classList.add('opacity-0');
+            }, 4800);
+        }
+
+        function spawnRisingLantern(originEl) {
+            const rect = originEl.getBoundingClientRect();
+            const lantern = document.createElement('div');
+            lantern.className = 'rising-wish-lantern flex flex-col items-center';
+            lantern.style.left = `${rect.left + rect.width / 2}px`;
+            lantern.style.top = `${rect.top}px`;
+            lantern.innerHTML = `
+                <div class="w-9 h-11 rounded-t-2xl rounded-b-lg bg-gradient-to-b from-amber-200 via-yellow-300 to-amber-500 border border-amber-100 shadow-[0_0_28px_rgba(253,224,71,0.9)] flex items-center justify-center text-sm">
+                    ✨
+                </div>
+                <div class="w-1.5 h-3 bg-amber-300/80 blur-[2px] rounded-full -mt-0.5"></div>
+            `;
+            document.body.appendChild(lantern);
+            setTimeout(() => lantern.remove(), 3000);
+        }
+
+        function renderWishPills() {
+            sentWishesList.innerHTML = '';
+            if (savedWishes.length === 0) {
+                sentWishesSection.classList.add('hidden');
+                return;
+            }
+            sentWishesSection.classList.remove('hidden');
+
+            savedWishes.forEach((w) => {
+                const pill = document.createElement('button');
+                pill.type = 'button';
+                pill.className = 'px-3.5 py-1.5 rounded-full bg-amber-300/10 hover:bg-amber-300/20 border border-amber-200/35 text-amber-100 text-xs font-medium transition-all cursor-pointer max-w-[220px] truncate';
+                pill.textContent = `⭐ ${w.text}`;
+                pill.addEventListener('click', () => {
+                    showWishToast(`⭐ آرزوی تو: «${w.text}» ✨`);
+                    if (nightActive) {
+                        burstNightFirework(w.rx * nightW, w.ry * nightH, '#FDE047');
+                    }
+                });
+                sentWishesList.appendChild(pill);
+            });
+        }
+
+        function sendWishToSky(isSecret = false) {
+            const rawText = wishInput.value.trim();
+            const wishText = isSecret
+                ? 'آرزوی پنهانیِ ۱۹ سالگی 💛'
+                : (rawText || 'آرزوی پنهانیِ ۱۹ سالگی 💛');
+
+            const rx = 0.14 + Math.random() * 0.72;
+            const ry = 0.12 + Math.random() * 0.34;
+            savedWishes.unshift({ text: wishText, rx, ry });
+            if (savedWishes.length > 12) savedWishes = savedWishes.slice(0, 12);
+
+            nightWishStars.push({ rx, ry, phase: 0 });
+            saveWishesToStorage();
+            renderWishPills();
+            wishInput.value = '';
+
+            spawnRisingLantern(sendWishSkyBtn);
+
+            const volley = [
+                { x: 0.2, y: 0.22, delay: 0 },
+                { x: 0.8, y: 0.2, delay: 160 },
+                { x: 0.5, y: 0.15, delay: 340 },
+                { x: 0.32, y: 0.3, delay: 520 },
+                { x: 0.68, y: 0.28, delay: 680 }
+            ];
+            volley.forEach(v => {
+                setTimeout(() => {
+                    if (nightActive) launchNightFirework(nightW * v.x, nightH * v.y);
+                }, v.delay);
+            });
+            spawnNightShootingStar(true);
+
+            showWishToast(
+                isSecret || !rawText
+                    ? 'آرزوی پنهانیت راهی آسمون شد نرگس قشنگم... ایشالا همشون برآورده شن ✨💛'
+                    : `ستاره‌ی آرزوت («${wishText}») توی آسمونِ ما روشن شد ✨💛`
+            );
+        }
+
+        sendWishSkyBtn.addEventListener('click', () => sendWishToSky(false));
+        sendSecretWishBtn.addEventListener('click', () => sendWishToSky(true));
+        wishInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') sendWishToSky(false);
+        });
+
+        loadSavedWishes();
+
+        window.addEventListener('resize', () => {
+            if (nightActive) resizeNightCanvas();
+        });
+    </script>
+</body>
+</html>
